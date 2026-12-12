@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.npy binary
+*.onnx binary
+*.gz binary
+models/*/tokenizer.json -text

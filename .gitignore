@@ -1,0 +1,6 @@
+.venv/
+.cache/
+__pycache__/
+*.tmp
+*.tmp.npy
+data/review_progress.tsv

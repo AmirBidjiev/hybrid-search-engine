@@ -1,0 +1,1001 @@
+qid	model	rank	doc	grade	title
+01	BM25	1	PMC10104165	2	Associations between Aircraft Noise Exposure and Self-Reported Sleep Duration and Quality in the United States-Based Prospective Nurses' Health Study Cohort.
+01	BM25	2	PMC11423769	2	Associations between Aircraft Noise, Sleep, and Sleep-Wake Cycle: Actimetric Data from the UK Biobank Cohort near Four Major Airports.
+01	BM25	3	PMC1310905	1	Hypertension and Exposure to Noise near Airports (HYENA): study design and noise exposure assessment.
+01	BM25	4	PMC2265027	1	Hypertension and exposure to noise near airports: the HYENA study.
+01	BM25	5	PMC8846369	0	Sociodemographic Patterns of Exposure to Civil Aircraft Noise in the United States.
+01	BM25	6	PMC9272916	2	Environmental Noise and Effects on Sleep: An Update to the WHO Systematic Review and Meta-Analysis.
+01	BM25	7	PMC6791575	0	Impacts of Subchronic, High-Level Noise Exposure on Sleep and Metabolic Parameters: A Juvenile Rodent Model.
+01	BM25	8	PMC3491945	1	Associations between nighttime traffic noise and sleep: the Finnish public sector study.
+01	BM25	9	PMC2801169	1	Saliva cortisol and exposure to aircraft noise in six European countries.
+01	BM25	10	PMC6768316	0	Impact of Long-Term Exposure to Wind Turbine Noise on Redemption of Sleep Medication and Antidepressants: A Nationwide Cohort Study.
+01	Dense	1	PMC11423769	2	Associations between Aircraft Noise, Sleep, and Sleep-Wake Cycle: Actimetric Data from the UK Biobank Cohort near Four Major Airports.
+01	Dense	2	PMC10104165	2	Associations between Aircraft Noise Exposure and Self-Reported Sleep Duration and Quality in the United States-Based Prospective Nurses' Health Study Cohort.
+01	Dense	3	PMC4080526	1	Long-term aircraft noise exposure and body mass index, waist circumference, and type 2 diabetes: a prospective study.
+01	Dense	4	PMC9272916	2	Environmental Noise and Effects on Sleep: An Update to the WHO Systematic Review and Meta-Analysis.
+01	Dense	5	PMC3491945	1	Associations between nighttime traffic noise and sleep: the Finnish public sector study.
+01	Dense	6	PMC8846369	0	Sociodemographic Patterns of Exposure to Civil Aircraft Noise in the United States.
+01	Dense	7	PMC1240282	1	Annoyance from transportation noise: relationships with exposure metrics DNL and DENL and their confidence intervals.
+01	Dense	8	PMC1310905	1	Hypertension and Exposure to Noise near Airports (HYENA): study design and noise exposure assessment.
+01	Dense	9	PMC10695265	0	Association between Noise and Cardiovascular Disease in a Nationwide U.S. Prospective Cohort Study of Women Followed from 1988 to 2018.
+01	Dense	10	PMC6791575	0	Impacts of Subchronic, High-Level Noise Exposure on Sleep and Metabolic Parameters: A Juvenile Rodent Model.
+01	Hybrid	1	PMC10104165	2	Associations between Aircraft Noise Exposure and Self-Reported Sleep Duration and Quality in the United States-Based Prospective Nurses' Health Study Cohort.
+01	Hybrid	2	PMC11423769	2	Associations between Aircraft Noise, Sleep, and Sleep-Wake Cycle: Actimetric Data from the UK Biobank Cohort near Four Major Airports.
+01	Hybrid	3	PMC9272916	2	Environmental Noise and Effects on Sleep: An Update to the WHO Systematic Review and Meta-Analysis.
+01	Hybrid	4	PMC1310905	1	Hypertension and Exposure to Noise near Airports (HYENA): study design and noise exposure assessment.
+01	Hybrid	5	PMC8846369	0	Sociodemographic Patterns of Exposure to Civil Aircraft Noise in the United States.
+01	Hybrid	6	PMC3491945	1	Associations between nighttime traffic noise and sleep: the Finnish public sector study.
+01	Hybrid	7	PMC4080526	1	Long-term aircraft noise exposure and body mass index, waist circumference, and type 2 diabetes: a prospective study.
+01	Hybrid	8	PMC6791575	0	Impacts of Subchronic, High-Level Noise Exposure on Sleep and Metabolic Parameters: A Juvenile Rodent Model.
+01	Hybrid	9	PMC2265027	1	Hypertension and exposure to noise near airports: the HYENA study.
+01	Hybrid	10	PMC6768316	0	Impact of Long-Term Exposure to Wind Turbine Noise on Redemption of Sleep Medication and Antidepressants: A Nationwide Cohort Study.
+01	Final	1	PMC11423769	2	Associations between Aircraft Noise, Sleep, and Sleep-Wake Cycle: Actimetric Data from the UK Biobank Cohort near Four Major Airports.
+01	Final	2	PMC10104165	2	Associations between Aircraft Noise Exposure and Self-Reported Sleep Duration and Quality in the United States-Based Prospective Nurses' Health Study Cohort.
+01	Final	3	PMC2265027	1	Hypertension and exposure to noise near airports: the HYENA study.
+01	Final	4	PMC1310905	1	Hypertension and Exposure to Noise near Airports (HYENA): study design and noise exposure assessment.
+01	Final	5	PMC2801169	1	Saliva cortisol and exposure to aircraft noise in six European countries.
+01	Final	6	PMC9272916	2	Environmental Noise and Effects on Sleep: An Update to the WHO Systematic Review and Meta-Analysis.
+01	Final	7	PMC4080526	1	Long-term aircraft noise exposure and body mass index, waist circumference, and type 2 diabetes: a prospective study.
+01	Final	8	PMC8846369	0	Sociodemographic Patterns of Exposure to Civil Aircraft Noise in the United States.
+01	Final	9	PMC5915209	1	Exposure to Road, Railway, and Aircraft Noise and Arterial Stiffness in the SAPALDIA Study: Annual Average Noise Levels and Temporal Noise Characteristics.
+01	Final	10	PMC5947937	1	Long-Term Exposure to Transportation Noise in Relation to Development of Obesity—a Cohort Study.
+01	Depth10	1	PMC11423769	2	Associations between Aircraft Noise, Sleep, and Sleep-Wake Cycle: Actimetric Data from the UK Biobank Cohort near Four Major Airports.
+01	Depth10	2	PMC10104165	2	Associations between Aircraft Noise Exposure and Self-Reported Sleep Duration and Quality in the United States-Based Prospective Nurses' Health Study Cohort.
+01	Depth10	3	PMC2265027	1	Hypertension and exposure to noise near airports: the HYENA study.
+01	Depth10	4	PMC1310905	1	Hypertension and Exposure to Noise near Airports (HYENA): study design and noise exposure assessment.
+01	Depth10	5	PMC9272916	2	Environmental Noise and Effects on Sleep: An Update to the WHO Systematic Review and Meta-Analysis.
+01	Depth10	6	PMC4080526	1	Long-term aircraft noise exposure and body mass index, waist circumference, and type 2 diabetes: a prospective study.
+01	Depth10	7	PMC8846369	0	Sociodemographic Patterns of Exposure to Civil Aircraft Noise in the United States.
+01	Depth10	8	PMC6768316	0	Impact of Long-Term Exposure to Wind Turbine Noise on Redemption of Sleep Medication and Antidepressants: A Nationwide Cohort Study.
+01	Depth10	9	PMC3491945	1	Associations between nighttime traffic noise and sleep: the Finnish public sector study.
+01	Depth10	10	PMC6791575	0	Impacts of Subchronic, High-Level Noise Exposure on Sleep and Metabolic Parameters: A Juvenile Rodent Model.
+02	BM25	1	PMC3230437	2	Peat bog wildfire smoke exposure in rural North Carolina is associated with cardiopulmonary emergency department visits assessed through syndromic surveillance.
+02	BM25	2	PMC1519079	1	Air pollution and unscheduled hospital outpatient and emergency room visits.
+02	BM25	3	PMC6371661	1	Estimates of the Global Burden of Ambient PM 2.5 , Ozone, and NO 2 on Asthma Incidence and Emergency Room Visits.
+02	BM25	4	PMC3801470	1	Evaluation of a wildfire smoke forecasting system as a tool for public health protection.
+02	BM25	5	PMC4559956	0	Extreme Precipitation and Emergency Room Visits for Gastrointestinal Illness in Areas with and without Combined Sewer Systems: An Analysis of Massachusetts Data, 2003-2007.
+02	BM25	6	PMC7313403	1	Sub-Daily Exposure to Fine Particulate Matter and Ambulance Dispatches during Wildfire Seasons: A Case-Crossover Study in British Columbia, Canada.
+02	BM25	7	PMC1469790	1	Air pollution and emergency room visits for asthma in Santa Clara County, California.
+02	BM25	8	PMC5010409	1	Critical Review of Health Impacts of Wildfire Smoke Exposure.
+02	BM25	9	PMC5947952	0	Sanitary Sewer Overflows and Emergency Room Visits for Gastrointestinal Illness: Analysis of Massachusetts Data, 2006-2007.
+02	BM25	10	PMC2801171	1	Air pollution, aeroallergens, and emergency room visits for acute respiratory diseases and gastroenteric disorders among young children in six Italian cities.
+02	Dense	1	PMC1469790	1	Air pollution and emergency room visits for asthma in Santa Clara County, California.
+02	Dense	2	PMC3230386	1	Three measures of forest fire smoke exposure and their associations with respiratory and cardiovascular health outcomes in a population-based cohort.
+02	Dense	3	PMC5010409	1	Critical Review of Health Impacts of Wildfire Smoke Exposure.
+02	Dense	4	PMC3230437	2	Peat bog wildfire smoke exposure in rural North Carolina is associated with cardiopulmonary emergency department visits assessed through syndromic surveillance.
+02	Dense	5	PMC3385425	1	Association between residential proximity to fuel-fired power plants and hospitalization rate for respiratory diseases.
+02	Dense	6	PMC9406613	0	Residential Wood Burning and Pulmonary Function in the Agricultural Lung Health Study.
+02	Dense	7	PMC6768318	1	Cardiopulmonary Effects of Fine Particulate Matter Exposure among Older Adults, during Wildfire and Non-Wildfire Periods, in the United States 2008-2010.
+02	Dense	8	PMC7313403	1	Sub-Daily Exposure to Fine Particulate Matter and Ambulance Dispatches during Wildfire Seasons: A Case-Crossover Study in British Columbia, Canada.
+02	Dense	9	PMC3801470	1	Evaluation of a wildfire smoke forecasting system as a tool for public health protection.
+02	Dense	10	PMC1566273	0	Buildings operations and ETS exposure.
+02	Hybrid	1	PMC3230437	2	Peat bog wildfire smoke exposure in rural North Carolina is associated with cardiopulmonary emergency department visits assessed through syndromic surveillance.
+02	Hybrid	2	PMC1469790	1	Air pollution and emergency room visits for asthma in Santa Clara County, California.
+02	Hybrid	3	PMC5010409	1	Critical Review of Health Impacts of Wildfire Smoke Exposure.
+02	Hybrid	4	PMC3801470	1	Evaluation of a wildfire smoke forecasting system as a tool for public health protection.
+02	Hybrid	5	PMC7313403	1	Sub-Daily Exposure to Fine Particulate Matter and Ambulance Dispatches during Wildfire Seasons: A Case-Crossover Study in British Columbia, Canada.
+02	Hybrid	6	PMC6768318	1	Cardiopulmonary Effects of Fine Particulate Matter Exposure among Older Adults, during Wildfire and Non-Wildfire Periods, in the United States 2008-2010.
+02	Hybrid	7	PMC3230386	1	Three measures of forest fire smoke exposure and their associations with respiratory and cardiovascular health outcomes in a population-based cohort.
+02	Hybrid	8	PMC2801171	1	Air pollution, aeroallergens, and emergency room visits for acute respiratory diseases and gastroenteric disorders among young children in six Italian cities.
+02	Hybrid	9	PMC10644899	1	Contrasting Health Outcomes following a Severe Smoke Episode and Ambient Air Pollution in Early Life: Findings from an Australian Data Linkage Cohort Study of Hospital Utilization.
+02	Hybrid	10	PMC1519079	1	Air pollution and unscheduled hospital outpatient and emergency room visits.
+02	Final	1	PMC3230437	2	Peat bog wildfire smoke exposure in rural North Carolina is associated with cardiopulmonary emergency department visits assessed through syndromic surveillance.
+02	Final	2	PMC2801171	1	Air pollution, aeroallergens, and emergency room visits for acute respiratory diseases and gastroenteric disorders among young children in six Italian cities.
+02	Final	3	PMC3230386	1	Three measures of forest fire smoke exposure and their associations with respiratory and cardiovascular health outcomes in a population-based cohort.
+02	Final	4	PMC3801470	1	Evaluation of a wildfire smoke forecasting system as a tool for public health protection.
+02	Final	5	PMC1469790	1	Air pollution and emergency room visits for asthma in Santa Clara County, California.
+02	Final	6	PMC5010409	1	Critical Review of Health Impacts of Wildfire Smoke Exposure.
+02	Final	7	PMC6371661	1	Estimates of the Global Burden of Ambient PM 2.5 , Ozone, and NO 2 on Asthma Incidence and Emergency Room Visits.
+02	Final	8	PMC1519079	1	Air pollution and unscheduled hospital outpatient and emergency room visits.
+02	Final	9	PMC7313403	1	Sub-Daily Exposure to Fine Particulate Matter and Ambulance Dispatches during Wildfire Seasons: A Case-Crossover Study in British Columbia, Canada.
+02	Final	10	PMC10644899	1	Contrasting Health Outcomes following a Severe Smoke Episode and Ambient Air Pollution in Early Life: Findings from an Australian Data Linkage Cohort Study of Hospital Utilization.
+02	Depth10	1	PMC3230437	2	Peat bog wildfire smoke exposure in rural North Carolina is associated with cardiopulmonary emergency department visits assessed through syndromic surveillance.
+02	Depth10	2	PMC2801171	1	Air pollution, aeroallergens, and emergency room visits for acute respiratory diseases and gastroenteric disorders among young children in six Italian cities.
+02	Depth10	3	PMC3230386	1	Three measures of forest fire smoke exposure and their associations with respiratory and cardiovascular health outcomes in a population-based cohort.
+02	Depth10	4	PMC3801470	1	Evaluation of a wildfire smoke forecasting system as a tool for public health protection.
+02	Depth10	5	PMC1469790	1	Air pollution and emergency room visits for asthma in Santa Clara County, California.
+02	Depth10	6	PMC5010409	1	Critical Review of Health Impacts of Wildfire Smoke Exposure.
+02	Depth10	7	PMC1519079	1	Air pollution and unscheduled hospital outpatient and emergency room visits.
+02	Depth10	8	PMC7313403	1	Sub-Daily Exposure to Fine Particulate Matter and Ambulance Dispatches during Wildfire Seasons: A Case-Crossover Study in British Columbia, Canada.
+02	Depth10	9	PMC10644899	1	Contrasting Health Outcomes following a Severe Smoke Episode and Ambient Air Pollution in Early Life: Findings from an Australian Data Linkage Cohort Study of Hospital Utilization.
+02	Depth10	10	PMC6768318	1	Cardiopulmonary Effects of Fine Particulate Matter Exposure among Older Adults, during Wildfire and Non-Wildfire Periods, in the United States 2008-2010.
+03	BM25	1	PMC1257553	2	IQ and blood lead from 2 to 7 years of age: are the effects in older children the residual of high blood lead concentrations in 2-year-olds?
+03	BM25	2	PMC2235210	2	Blood lead concentrations < 10 microg/dL and child intelligence at 6 years of age.
+03	BM25	3	PMC1257652	2	Low-level environmental lead exposure and children's intellectual function: an international pooled analysis.
+03	BM25	4	PMC4348739	2	Environmental lead exposure and attention deficit/hyperactivity disorder symptom domains in a community sample of South Korean school-age children.
+03	BM25	5	PMC1470353	2	Lead exposure and intelligence in 7-year-old children: the Yugoslavia Prospective Study.
+03	BM25	6	PMC2569105	0	The relationship between prenatal PCB exposure and intelligence (IQ) in 9-year-old children.
+03	BM25	7	PMC3018493	1	Intellectual impairment in school-age children exposed to manganese from drinking water.
+03	BM25	8	PMC3018494	2	Hemoglobin, lead exposure, and intelligence quotient: effect modification by the DRD2 Taq IA polymorphism.
+03	BM25	9	PMC1567781	1	Antecedents and correlates of improved cognitive performance in children exposed in utero to low levels of lead.
+03	BM25	10	PMC1240871	2	Economic gains resulting from the reduction in children's exposure to lead in the United States.
+03	Dense	1	PMC1257652	2	Low-level environmental lead exposure and children's intellectual function: an international pooled analysis.
+03	Dense	2	PMC1247191	2	Recent developments in low-level lead exposure and intellectual impairment in children.
+03	Dense	3	PMC2790517	1	Lead exposure and behavior among young children in Chennai, India.
+03	Dense	4	PMC2235210	2	Blood lead concentrations < 10 microg/dL and child intelligence at 6 years of age.
+03	Dense	5	PMC1940087	1	The relationship between early childhood blood lead levels and performance on end-of-grade tests.
+03	Dense	6	PMC1257553	2	IQ and blood lead from 2 to 7 years of age: are the effects in older children the residual of high blood lead concentrations in 2-year-olds?
+03	Dense	7	PMC2721877	2	Age of greatest susceptibility to childhood lead exposure: a new statistical approach.
+03	Dense	8	PMC1567769	2	What can the study of lead teach us about other toxicants?
+03	Dense	9	PMC1470353	2	Lead exposure and intelligence in 7-year-old children: the Yugoslavia Prospective Study.
+03	Dense	10	PMC1314903	0	A critical review of biomarkers used for monitoring human exposure to lead: advantages, limitations, and future needs.
+03	Hybrid	1	PMC1257652	2	Low-level environmental lead exposure and children's intellectual function: an international pooled analysis.
+03	Hybrid	2	PMC2235210	2	Blood lead concentrations < 10 microg/dL and child intelligence at 6 years of age.
+03	Hybrid	3	PMC1257553	2	IQ and blood lead from 2 to 7 years of age: are the effects in older children the residual of high blood lead concentrations in 2-year-olds?
+03	Hybrid	4	PMC1470353	2	Lead exposure and intelligence in 7-year-old children: the Yugoslavia Prospective Study.
+03	Hybrid	5	PMC4348739	2	Environmental lead exposure and attention deficit/hyperactivity disorder symptom domains in a community sample of South Korean school-age children.
+03	Hybrid	6	PMC1567781	1	Antecedents and correlates of improved cognitive performance in children exposed in utero to low levels of lead.
+03	Hybrid	7	PMC2721877	2	Age of greatest susceptibility to childhood lead exposure: a new statistical approach.
+03	Hybrid	8	PMC1280400	2	Testing the dose-response specification in epidemiology: public health and policy consequences for lead.
+03	Hybrid	9	PMC3018494	2	Hemoglobin, lead exposure, and intelligence quotient: effect modification by the DRD2 Taq IA polymorphism.
+03	Hybrid	10	PMC1459938	2	Reduced intellectual development in children with prenatal lead exposure.
+03	Final	1	PMC1257652	2	Low-level environmental lead exposure and children's intellectual function: an international pooled analysis.
+03	Final	2	PMC1567781	1	Antecedents and correlates of improved cognitive performance in children exposed in utero to low levels of lead.
+03	Final	3	PMC1567769	2	What can the study of lead teach us about other toxicants?
+03	Final	4	PMC1247191	2	Recent developments in low-level lead exposure and intellectual impairment in children.
+03	Final	5	PMC2790517	1	Lead exposure and behavior among young children in Chennai, India.
+03	Final	6	PMC1459938	2	Reduced intellectual development in children with prenatal lead exposure.
+03	Final	7	PMC4348739	2	Environmental lead exposure and attention deficit/hyperactivity disorder symptom domains in a community sample of South Korean school-age children.
+03	Final	8	PMC1240871	2	Economic gains resulting from the reduction in children's exposure to lead in the United States.
+03	Final	9	PMC1940087	1	The relationship between early childhood blood lead levels and performance on end-of-grade tests.
+03	Final	10	PMC2721877	2	Age of greatest susceptibility to childhood lead exposure: a new statistical approach.
+03	Depth10	1	PMC1257652	2	Low-level environmental lead exposure and children's intellectual function: an international pooled analysis.
+03	Depth10	2	PMC1567781	1	Antecedents and correlates of improved cognitive performance in children exposed in utero to low levels of lead.
+03	Depth10	3	PMC1459938	2	Reduced intellectual development in children with prenatal lead exposure.
+03	Depth10	4	PMC4348739	2	Environmental lead exposure and attention deficit/hyperactivity disorder symptom domains in a community sample of South Korean school-age children.
+03	Depth10	5	PMC2721877	2	Age of greatest susceptibility to childhood lead exposure: a new statistical approach.
+03	Depth10	6	PMC1257553	2	IQ and blood lead from 2 to 7 years of age: are the effects in older children the residual of high blood lead concentrations in 2-year-olds?
+03	Depth10	7	PMC3018494	2	Hemoglobin, lead exposure, and intelligence quotient: effect modification by the DRD2 Taq IA polymorphism.
+03	Depth10	8	PMC1470353	2	Lead exposure and intelligence in 7-year-old children: the Yugoslavia Prospective Study.
+03	Depth10	9	PMC2235210	2	Blood lead concentrations < 10 microg/dL and child intelligence at 6 years of age.
+03	Depth10	10	PMC1280400	2	Testing the dose-response specification in epidemiology: public health and policy consequences for lead.
+04	BM25	1	PMC1518976	2	Drinking water and cancer.
+04	BM25	2	PMC3059988	2	Utility of recent studies to assess the National Research Council 2001 estimates of cancer risk from ingested arsenic.
+04	BM25	3	PMC1519547	2	Cancer risks from arsenic in drinking water.
+04	BM25	4	PMC1533320	2	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+04	BM25	5	PMC1566462	2	Arsenic concentrations in well water and risk of bladder and kidney cancer in Finland.
+04	BM25	6	PMC2072844	1	Total fluid and water consumption and the joint effect of exposure to disinfection by-products on risk of bladder cancer.
+04	BM25	7	PMC3230387	1	Estimating water supply arsenic levels in the New England Bladder Cancer Study.
+04	BM25	8	PMC2235208	2	Arsenic in drinking-water and risk for cancer in Denmark.
+04	BM25	9	PMC2599759	1	Speciation of arsenic in exfoliated urinary bladder epithelial cells from individuals exposed to arsenic in drinking water.
+04	BM25	10	PMC1470381	1	Inorganic arsenic: a need and an opportunity to improve risk assessment.
+04	Dense	1	PMC3059988	2	Utility of recent studies to assess the National Research Council 2001 estimates of cancer risk from ingested arsenic.
+04	Dense	2	PMC3230387	1	Estimating water supply arsenic levels in the New England Bladder Cancer Study.
+04	Dense	3	PMC1519547	2	Cancer risks from arsenic in drinking water.
+04	Dense	4	PMC2072844	1	Total fluid and water consumption and the joint effect of exposure to disinfection by-products on risk of bladder cancer.
+04	Dense	5	PMC1533320	2	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+04	Dense	6	PMC1566462	2	Arsenic concentrations in well water and risk of bladder and kidney cancer in Finland.
+04	Dense	7	PMC1566491	0	Excretion of arsenic in urine as a function of exposure to arsenic in drinking water.
+04	Dense	8	PMC1518976	2	Drinking water and cancer.
+04	Dense	9	PMC2235208	2	Arsenic in drinking-water and risk for cancer in Denmark.
+04	Dense	10	PMC2599759	1	Speciation of arsenic in exfoliated urinary bladder epithelial cells from individuals exposed to arsenic in drinking water.
+04	Hybrid	1	PMC3059988	2	Utility of recent studies to assess the National Research Council 2001 estimates of cancer risk from ingested arsenic.
+04	Hybrid	2	PMC1519547	2	Cancer risks from arsenic in drinking water.
+04	Hybrid	3	PMC1518976	2	Drinking water and cancer.
+04	Hybrid	4	PMC3230387	1	Estimating water supply arsenic levels in the New England Bladder Cancer Study.
+04	Hybrid	5	PMC1533320	2	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+04	Hybrid	6	PMC2072844	1	Total fluid and water consumption and the joint effect of exposure to disinfection by-products on risk of bladder cancer.
+04	Hybrid	7	PMC1566462	2	Arsenic concentrations in well water and risk of bladder and kidney cancer in Finland.
+04	Hybrid	8	PMC2235208	2	Arsenic in drinking-water and risk for cancer in Denmark.
+04	Hybrid	9	PMC2599759	1	Speciation of arsenic in exfoliated urinary bladder epithelial cells from individuals exposed to arsenic in drinking water.
+04	Hybrid	10	PMC1470381	1	Inorganic arsenic: a need and an opportunity to improve risk assessment.
+04	Final	1	PMC1519547	2	Cancer risks from arsenic in drinking water.
+04	Final	2	PMC1533320	2	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+04	Final	3	PMC3230387	1	Estimating water supply arsenic levels in the New England Bladder Cancer Study.
+04	Final	4	PMC1638195	2	Risk of internal cancers from arsenic in drinking water.
+04	Final	5	PMC2072844	1	Total fluid and water consumption and the joint effect of exposure to disinfection by-products on risk of bladder cancer.
+04	Final	6	PMC1566462	2	Arsenic concentrations in well water and risk of bladder and kidney cancer in Finland.
+04	Final	7	PMC3059988	2	Utility of recent studies to assess the National Research Council 2001 estimates of cancer risk from ingested arsenic.
+04	Final	8	PMC1241238	1	Arsenite cocarcinogenesis: an animal model derived from genetic toxicology studies.
+04	Final	9	PMC1518976	2	Drinking water and cancer.
+04	Final	10	PMC2599759	1	Speciation of arsenic in exfoliated urinary bladder epithelial cells from individuals exposed to arsenic in drinking water.
+04	Depth10	1	PMC1519547	2	Cancer risks from arsenic in drinking water.
+04	Depth10	2	PMC1533320	2	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+04	Depth10	3	PMC3230387	1	Estimating water supply arsenic levels in the New England Bladder Cancer Study.
+04	Depth10	4	PMC2072844	1	Total fluid and water consumption and the joint effect of exposure to disinfection by-products on risk of bladder cancer.
+04	Depth10	5	PMC1566462	2	Arsenic concentrations in well water and risk of bladder and kidney cancer in Finland.
+04	Depth10	6	PMC3059988	2	Utility of recent studies to assess the National Research Council 2001 estimates of cancer risk from ingested arsenic.
+04	Depth10	7	PMC1518976	2	Drinking water and cancer.
+04	Depth10	8	PMC2599759	1	Speciation of arsenic in exfoliated urinary bladder epithelial cells from individuals exposed to arsenic in drinking water.
+04	Depth10	9	PMC2235208	2	Arsenic in drinking-water and risk for cancer in Denmark.
+04	Depth10	10	PMC1470381	1	Inorganic arsenic: a need and an opportunity to improve risk assessment.
+05	BM25	1	PMC4216145	2	Heat, heat waves, and hospital admissions among the elderly in the United States, 1992-2006.
+05	BM25	2	PMC3440088	0	The temporal lag structure of short-term associations of fine particulate matter chemical constituents and cardiovascular and respiratory hospitalizations.
+05	BM25	3	PMC3080925	0	Distributed lag analyses of daily hospital admissions and source-apportioned fine particle air pollution.
+05	BM25	4	PMC3556608	2	Excessive heat and respiratory hospitalizations in New York State: estimating current and future public health burden related to climate change.
+05	BM25	5	PMC8860302	2	Projecting Temperature-Attributable Mortality and Hospital Admissions due to Enteric Infections in the Philippines.
+05	BM25	6	PMC7319773	0	Health Effects of Asian Dust: A Systematic Review and Meta-Analysis.
+05	BM25	7	PMC3230427	0	Chemical properties of air pollutants and cause-specific hospital admissions among the elderly in Atlanta, Georgia.
+05	BM25	8	PMC3339455	0	Effects of coarse particulate matter on emergency hospital admissions for respiratory diseases: a time-series analysis in Hong Kong.
+05	BM25	9	PMC4829979	0	Desert Dust Outbreaks in Southern Europe: Contribution to Daily PM₁₀ Concentrations and Short-Term Associations with Mortality and Hospital Admissions.
+05	BM25	10	PMC1533184	1	Carbon monoxide and hospital admissions for congestive heart failure: evidence of an increased effect at low temperatures.
+05	Dense	1	PMC11110655	2	Heat Exposure and Cause-Specific Hospital Admissions in Spain: A Nationwide Cross-Sectional Study.
+05	Dense	2	PMC4216158	1	Summertime acute heat illness in U.S. emergency departments from 2006 through 2010: analysis of a nationally representative sample.
+05	Dense	3	PMC4216145	2	Heat, heat waves, and hospital admissions among the elderly in the United States, 1992-2006.
+05	Dense	4	PMC2627866	2	The 2006 California heat wave: impacts on hospitalizations and emergency department visits.
+05	Dense	5	PMC8767980	1	Warm Season and Emergency Department Visits to U.S. Children's Hospitals.
+05	Dense	6	PMC5730512	1	Time-series Analysis of Heat Waves and Emergency Department Visits in Atlanta, 1993 to 2012.
+05	Dense	7	PMC6371650	2	Geographic, Demographic, and Temporal Variations in the Association between Heat Exposure and Hospitalization in Brazil: A Nationwide Study between 2000 and 2015.
+05	Dense	8	PMC1533184	1	Carbon monoxide and hospital admissions for congestive heart failure: evidence of an increased effect at low temperatures.
+05	Dense	9	PMC1519079	0	Air pollution and unscheduled hospital outpatient and emergency room visits.
+05	Dense	10	PMC10181675	1	Mortality Risk of Hot Nights: A Nationwide Population-Based Retrospective Study in Japan.
+05	Hybrid	1	PMC4216145	2	Heat, heat waves, and hospital admissions among the elderly in the United States, 1992-2006.
+05	Hybrid	2	PMC11110655	2	Heat Exposure and Cause-Specific Hospital Admissions in Spain: A Nationwide Cross-Sectional Study.
+05	Hybrid	3	PMC3556608	2	Excessive heat and respiratory hospitalizations in New York State: estimating current and future public health burden related to climate change.
+05	Hybrid	4	PMC1533184	1	Carbon monoxide and hospital admissions for congestive heart failure: evidence of an increased effect at low temperatures.
+05	Hybrid	5	PMC8860302	2	Projecting Temperature-Attributable Mortality and Hospital Admissions due to Enteric Infections in the Philippines.
+05	Hybrid	6	PMC1241612	2	Temperature, air pollution, and hospitalization for cardiovascular diseases among elderly people in Denver.
+05	Hybrid	7	PMC10181675	1	Mortality Risk of Hot Nights: A Nationwide Population-Based Retrospective Study in Japan.
+05	Hybrid	8	PMC3339455	0	Effects of coarse particulate matter on emergency hospital admissions for respiratory diseases: a time-series analysis in Hong Kong.
+05	Hybrid	9	PMC1638060	0	Air pollution and daily hospital admissions in metropolitan Los Angeles.
+05	Hybrid	10	PMC1519924	0	A critical review of studies of the association between demands for hospital services and air pollution.
+05	Final	1	PMC4216145	2	Heat, heat waves, and hospital admissions among the elderly in the United States, 1992-2006.
+05	Final	2	PMC2569097	2	The effect of heat waves on mental health in a temperate Australian city.
+05	Final	3	PMC11110655	2	Heat Exposure and Cause-Specific Hospital Admissions in Spain: A Nationwide Cross-Sectional Study.
+05	Final	4	PMC3346770	2	Evaluation of a heat vulnerability index on abnormally hot days: an environmental public health tracking study.
+05	Final	5	PMC3556608	2	Excessive heat and respiratory hospitalizations in New York State: estimating current and future public health burden related to climate change.
+05	Final	6	PMC1533184	1	Carbon monoxide and hospital admissions for congestive heart failure: evidence of an increased effect at low temperatures.
+05	Final	7	PMC8860302	2	Projecting Temperature-Attributable Mortality and Hospital Admissions due to Enteric Infections in the Philippines.
+05	Final	8	PMC3948034	1	Associations between extreme precipitation and gastrointestinal-related hospital admissions in Chennai, India.
+05	Final	9	PMC1241612	2	Temperature, air pollution, and hospitalization for cardiovascular diseases among elderly people in Denver.
+05	Final	10	PMC1240695	0	A tale of two cities: effects of air pollution on hospital admissions in Hong Kong and London compared.
+05	Depth10	1	PMC4216145	2	Heat, heat waves, and hospital admissions among the elderly in the United States, 1992-2006.
+05	Depth10	2	PMC11110655	2	Heat Exposure and Cause-Specific Hospital Admissions in Spain: A Nationwide Cross-Sectional Study.
+05	Depth10	3	PMC3556608	2	Excessive heat and respiratory hospitalizations in New York State: estimating current and future public health burden related to climate change.
+05	Depth10	4	PMC1533184	1	Carbon monoxide and hospital admissions for congestive heart failure: evidence of an increased effect at low temperatures.
+05	Depth10	5	PMC8860302	2	Projecting Temperature-Attributable Mortality and Hospital Admissions due to Enteric Infections in the Philippines.
+05	Depth10	6	PMC1241612	2	Temperature, air pollution, and hospitalization for cardiovascular diseases among elderly people in Denver.
+05	Depth10	7	PMC1638060	0	Air pollution and daily hospital admissions in metropolitan Los Angeles.
+05	Depth10	8	PMC10181675	1	Mortality Risk of Hot Nights: A Nationwide Population-Based Retrospective Study in Japan.
+05	Depth10	9	PMC1519924	0	A critical review of studies of the association between demands for hospital services and air pollution.
+05	Depth10	10	PMC3339455	0	Effects of coarse particulate matter on emergency hospital admissions for respiratory diseases: a time-series analysis in Hong Kong.
+06	BM25	1	PMC1241798	0	Proximity of California public schools to busy roads.
+06	BM25	2	PMC1367845	1	The influence of large-scale airborne particle decline and traffic-related exposure on children's lung function.
+06	BM25	3	PMC1241655	1	The relationship between air pollution from heavy traffic and allergic sensitization, bronchial hyperresponsiveness, and respiratory symptoms in Dutch schoolchildren.
+06	BM25	4	PMC2592264	0	Prospective analysis of traffic exposure as a risk factor for incident coronary heart disease: the Atherosclerosis Risk in Communities (ARIC) study.
+06	BM25	5	PMC1240559	0	Personal and outdoor nitrogen dioxide concentrations in relation to degree of urbanization and traffic density.
+06	BM25	6	PMC1566466	2	Examining associations between childhood asthma and traffic flow using a geographic information system.
+06	BM25	7	PMC2535634	2	Residential traffic and children's respiratory health.
+06	BM25	8	PMC3295334	1	Air pollution and acute respiratory response in a panel of asthmatic children along the U.S.-Mexico border.
+06	BM25	9	PMC3230449	1	Residential traffic-related pollution exposures and exhaled nitric oxide in the children's health study.
+06	BM25	10	PMC4529004	0	Air Pollution from Road Traffic and Systemic Inflammation in Adults: A Cross-Sectional Analysis in the European ESCAPE Project.
+06	Dense	1	PMC2535634	2	Residential traffic and children's respiratory health.
+06	Dense	2	PMC1566466	2	Examining associations between childhood asthma and traffic flow using a geographic information system.
+06	Dense	3	PMC1241655	1	The relationship between air pollution from heavy traffic and allergic sensitization, bronchial hyperresponsiveness, and respiratory symptoms in Dutch schoolchildren.
+06	Dense	4	PMC2801184	2	Self-reported truck traffic on the street of residence and symptoms of asthma and allergic disease: a global relationship in ISAAC phase 3.
+06	Dense	5	PMC3556611	2	"Near-roadway pollution and childhood asthma: implications for developing ""win-win"" compact urban development and clean vehicle strategies."
+06	Dense	6	PMC2569106	1	The influence of living near roadways on spirometry and exhaled nitric oxide in elementary schoolchildren.
+06	Dense	7	PMC1459934	2	Traffic, susceptibility, and childhood asthma.
+06	Dense	8	PMC2920902	2	Childhood incident asthma and traffic-related air pollution at home and school.
+06	Dense	9	PMC2685850	2	Long-term traffic-related exposures and asthma onset in schoolchildren in oslo, norway.
+06	Dense	10	PMC1566223	1	The environment and asthma in U.S. inner cities.
+06	Hybrid	1	PMC1241655	1	The relationship between air pollution from heavy traffic and allergic sensitization, bronchial hyperresponsiveness, and respiratory symptoms in Dutch schoolchildren.
+06	Hybrid	2	PMC2535634	2	Residential traffic and children's respiratory health.
+06	Hybrid	3	PMC1566466	2	Examining associations between childhood asthma and traffic flow using a geographic information system.
+06	Hybrid	4	PMC3295334	1	Air pollution and acute respiratory response in a panel of asthmatic children along the U.S.-Mexico border.
+06	Hybrid	5	PMC3556611	2	"Near-roadway pollution and childhood asthma: implications for developing ""win-win"" compact urban development and clean vehicle strategies."
+06	Hybrid	6	PMC1518936	1	Environmental risk factors of childhood asthma in urban centers.
+06	Hybrid	7	PMC1241798	0	Proximity of California public schools to busy roads.
+06	Hybrid	8	PMC1367845	1	The influence of large-scale airborne particle decline and traffic-related exposure on children's lung function.
+06	Hybrid	9	PMC1566223	1	The environment and asthma in U.S. inner cities.
+06	Hybrid	10	PMC3230449	1	Residential traffic-related pollution exposures and exhaled nitric oxide in the children's health study.
+06	Final	1	PMC1566466	2	Examining associations between childhood asthma and traffic flow using a geographic information system.
+06	Final	2	PMC1241655	1	The relationship between air pollution from heavy traffic and allergic sensitization, bronchial hyperresponsiveness, and respiratory symptoms in Dutch schoolchildren.
+06	Final	3	PMC2535634	2	Residential traffic and children's respiratory health.
+06	Final	4	PMC3295334	1	Air pollution and acute respiratory response in a panel of asthmatic children along the U.S.-Mexico border.
+06	Final	5	PMC3556611	2	"Near-roadway pollution and childhood asthma: implications for developing ""win-win"" compact urban development and clean vehicle strategies."
+06	Final	6	PMC1459934	2	Traffic, susceptibility, and childhood asthma.
+06	Final	7	PMC1367845	1	The influence of large-scale airborne particle decline and traffic-related exposure on children's lung function.
+06	Final	8	PMC1518936	1	Environmental risk factors of childhood asthma in urban centers.
+06	Final	9	PMC1241798	0	Proximity of California public schools to busy roads.
+06	Final	10	PMC2685850	2	Long-term traffic-related exposures and asthma onset in schoolchildren in oslo, norway.
+06	Depth10	1	PMC1566466	2	Examining associations between childhood asthma and traffic flow using a geographic information system.
+06	Depth10	2	PMC1241655	1	The relationship between air pollution from heavy traffic and allergic sensitization, bronchial hyperresponsiveness, and respiratory symptoms in Dutch schoolchildren.
+06	Depth10	3	PMC2535634	2	Residential traffic and children's respiratory health.
+06	Depth10	4	PMC3295334	1	Air pollution and acute respiratory response in a panel of asthmatic children along the U.S.-Mexico border.
+06	Depth10	5	PMC3556611	2	"Near-roadway pollution and childhood asthma: implications for developing ""win-win"" compact urban development and clean vehicle strategies."
+06	Depth10	6	PMC1367845	1	The influence of large-scale airborne particle decline and traffic-related exposure on children's lung function.
+06	Depth10	7	PMC1518936	1	Environmental risk factors of childhood asthma in urban centers.
+06	Depth10	8	PMC1241798	0	Proximity of California public schools to busy roads.
+06	Depth10	9	PMC1566223	1	The environment and asthma in U.S. inner cities.
+06	Depth10	10	PMC3230449	1	Residential traffic-related pollution exposures and exhaled nitric oxide in the children's health study.
+07	BM25	1	PMC10584058	2	Association of Redlining and Natural Environment with Depressive Symptoms in Women in the Sister Study.
+07	BM25	2	PMC11601096	1	Association of Postpartum Temperature Exposure with Postpartum Depression: A Retrospective Cohort Study in Southern California.
+07	BM25	3	PMC5010419	1	Exposure to Greenness and Mortality in a Nationwide Prospective Cohort Study of Women.
+07	BM25	4	PMC8409434	0	"Changes in Latina Women's Exposure to Cleaning Chemicals Associated with Switching from Conventional to ""Green"" Household Cleaning Products: The LUCIR Intervention Study."
+07	BM25	5	PMC10132140	0	Associations between Residential Greenspace and Fecundability in a North American Preconception Cohort Study.
+07	BM25	6	PMC1281276	0	Tetrachloroethylene (PCE, Perc) levels in residential dry cleaner buildings in diverse communities in New York City.
+07	BM25	7	PMC3226487	0	Intervention to lower household wood smoke exposure in Guatemala reduces ST-segment depression on electrocardiograms.
+07	BM25	8	PMC7839347	0	Redlines and Greenspace: The Relationship between Historical Redlining and 2010 Greenspace across the United States.
+07	BM25	9	PMC11218708	2	Association of Residential Greenness Exposure with Depression Incidence in Adults 50 Years of Age and Older: Findings from the Cohort Study on Global AGEing and Adult Health (SAGE) in China.
+07	BM25	10	PMC6752939	2	Greenness and Depression Incidence among Older Women.
+07	Dense	1	PMC6752939	2	Greenness and Depression Incidence among Older Women.
+07	Dense	2	PMC11218708	2	Association of Residential Greenness Exposure with Depression Incidence in Adults 50 Years of Age and Older: Findings from the Cohort Study on Global AGEing and Adult Health (SAGE) in China.
+07	Dense	3	PMC10584058	2	Association of Redlining and Natural Environment with Depressive Symptoms in Women in the Sister Study.
+07	Dense	4	PMC6108840	0	Residential Surrounding Greenness and Cognitive Decline: A 10-Year Follow-up of the Whitehall II Cohort.
+07	Dense	5	PMC7446772	0	Residential Greenness and Cardiovascular Disease Incidence, Readmission, and Mortality.
+07	Dense	6	PMC11253812	0	Midlife Residential Greenness and Late-Life Cognitive Decline among Nurses' Health Study Participants.
+07	Dense	7	PMC4181932	0	Residential greenness and birth outcomes: evaluating the influence of spatially correlated built-environment factors.
+07	Dense	8	PMC7755168	1	The Association between Residential Green Space in Childhood and Development of Attention Deficit Hyperactivity Disorder: A Population-Based Cohort Study.
+07	Dense	9	PMC6752936	0	Exposure to Residential Greenness as a Predictor of Cause-Specific Mortality and Stroke Incidence in the Rome Longitudinal Study.
+07	Dense	10	PMC10906659	0	Exposure to Neighborhood Greenness and Hypertension Incidence in Adults: A Longitudinal Cohort Study in Taiwan.
+07	Hybrid	1	PMC10584058	2	Association of Redlining and Natural Environment with Depressive Symptoms in Women in the Sister Study.
+07	Hybrid	2	PMC6752939	2	Greenness and Depression Incidence among Older Women.
+07	Hybrid	3	PMC11218708	2	Association of Residential Greenness Exposure with Depression Incidence in Adults 50 Years of Age and Older: Findings from the Cohort Study on Global AGEing and Adult Health (SAGE) in China.
+07	Hybrid	4	PMC5010419	1	Exposure to Greenness and Mortality in a Nationwide Prospective Cohort Study of Women.
+07	Hybrid	5	PMC10132140	0	Associations between Residential Greenspace and Fecundability in a North American Preconception Cohort Study.
+07	Hybrid	6	PMC7839347	0	Redlines and Greenspace: The Relationship between Historical Redlining and 2010 Greenspace across the United States.
+07	Hybrid	7	PMC6071798	0	Green Space Visits among Adolescents: Frequency and Predictors in the PIAMA Birth Cohort Study.
+07	Hybrid	8	PMC7755168	1	The Association between Residential Green Space in Childhood and Development of Attention Deficit Hyperactivity Disorder: A Population-Based Cohort Study.
+07	Hybrid	9	PMC9875842	0	Racial, Ethnic, and Socioeconomic Disparities in Multiple Measures of Blue and Green Spaces in the United States.
+07	Hybrid	10	PMC4256702	1	Green and blue spaces and behavioral development in Barcelona schoolchildren: the BREATHE project.
+07	Final	1	PMC10132140	0	Associations between Residential Greenspace and Fecundability in a North American Preconception Cohort Study.
+07	Final	2	PMC6752939	2	Greenness and Depression Incidence among Older Women.
+07	Final	3	PMC11218708	2	Association of Residential Greenness Exposure with Depression Incidence in Adults 50 Years of Age and Older: Findings from the Cohort Study on Global AGEing and Adult Health (SAGE) in China.
+07	Final	4	PMC10584058	2	Association of Redlining and Natural Environment with Depressive Symptoms in Women in the Sister Study.
+07	Final	5	PMC7446772	0	Residential Greenness and Cardiovascular Disease Incidence, Readmission, and Mortality.
+07	Final	6	PMC7755168	1	The Association between Residential Green Space in Childhood and Development of Attention Deficit Hyperactivity Disorder: A Population-Based Cohort Study.
+07	Final	7	PMC6071798	0	Green Space Visits among Adolescents: Frequency and Predictors in the PIAMA Birth Cohort Study.
+07	Final	8	PMC5010419	1	Exposure to Greenness and Mortality in a Nationwide Prospective Cohort Study of Women.
+07	Final	9	PMC3226487	0	Intervention to lower household wood smoke exposure in Guatemala reduces ST-segment depression on electrocardiograms.
+07	Final	10	PMC4256702	1	Green and blue spaces and behavioral development in Barcelona schoolchildren: the BREATHE project.
+07	Depth10	1	PMC10132140	0	Associations between Residential Greenspace and Fecundability in a North American Preconception Cohort Study.
+07	Depth10	2	PMC6752939	2	Greenness and Depression Incidence among Older Women.
+07	Depth10	3	PMC11218708	2	Association of Residential Greenness Exposure with Depression Incidence in Adults 50 Years of Age and Older: Findings from the Cohort Study on Global AGEing and Adult Health (SAGE) in China.
+07	Depth10	4	PMC10584058	2	Association of Redlining and Natural Environment with Depressive Symptoms in Women in the Sister Study.
+07	Depth10	5	PMC7755168	1	The Association between Residential Green Space in Childhood and Development of Attention Deficit Hyperactivity Disorder: A Population-Based Cohort Study.
+07	Depth10	6	PMC6071798	0	Green Space Visits among Adolescents: Frequency and Predictors in the PIAMA Birth Cohort Study.
+07	Depth10	7	PMC5010419	1	Exposure to Greenness and Mortality in a Nationwide Prospective Cohort Study of Women.
+07	Depth10	8	PMC4256702	1	Green and blue spaces and behavioral development in Barcelona schoolchildren: the BREATHE project.
+07	Depth10	9	PMC7839347	0	Redlines and Greenspace: The Relationship between Historical Redlining and 2010 Greenspace across the United States.
+07	Depth10	10	PMC9875842	0	Racial, Ethnic, and Socioeconomic Disparities in Multiple Measures of Blue and Green Spaces in the United States.
+08	BM25	1	PMC10424820	1	High Exposure to Perfluoroalkyl Substances and Antibody Responses to SARS-CoV-2 mRNA Vaccine-an Observational Study in Adults from Ronneby, Sweden.
+08	BM25	2	PMC7416537	2	Serum Perfluoroalkyl Substances, Vaccine Responses, and Morbidity in a Cohort of Guinea-Bissau Children.
+08	BM25	3	PMC10750888	2	Prenatal Exposure to Poly- and Perfluoroalkyl Substances (2009-2014) and Vaccine Antibody Titers of Measles, Mumps, Rubella, and Varicella in Children Four to Eight Years Old from the Healthy Start Cohort.
+08	BM25	4	PMC5744724	2	Serum Vaccine Antibody Concentrations in Adolescents Exposed to Perfluorinated Compounds.
+08	BM25	5	PMC10075082	1	Long-Term Exposure to Air Pollution and COVID-19 Vaccine Antibody Response in a General Population Cohort (COVICAT Study, Catalonia).
+08	BM25	6	PMC1240401	1	Vaccine-induced antibody responses as parameters of the influence of endogenous and environmental factors.
+08	BM25	7	PMC2957925	1	Serum concentrations of antibodies against vaccine toxoids in children exposed perinatally to immunotoxicants.
+08	BM25	8	PMC1241353	0	Modification of immune function through exposure to dietary aflatoxin in Gambian children.
+08	BM25	9	PMC1566588	0	Look, Ma! No pneumococcus!
+08	BM25	10	PMC4892928	1	A Birth Cohort Study of Maternal and Infant Serum PCB-153 and DDE Concentrations and Responses to Infant Tuberculosis Vaccination.
+08	Dense	1	PMC5744724	2	Serum Vaccine Antibody Concentrations in Adolescents Exposed to Perfluorinated Compounds.
+08	Dense	2	PMC10750888	2	Prenatal Exposure to Poly- and Perfluoroalkyl Substances (2009-2014) and Vaccine Antibody Titers of Measles, Mumps, Rubella, and Varicella in Children Four to Eight Years Old from the Healthy Start Cohort.
+08	Dense	3	PMC7416537	2	Serum Perfluoroalkyl Substances, Vaccine Responses, and Morbidity in a Cohort of Guinea-Bissau Children.
+08	Dense	4	PMC2957925	1	Serum concentrations of antibodies against vaccine toxoids in children exposed perinatally to immunotoxicants.
+08	Dense	5	PMC5743616	1	Humoral Immunity in Arsenic-Exposed Children in Rural Bangladesh: Total Immunoglobulins and Vaccine-Specific Antibodies.
+08	Dense	6	PMC10424820	1	High Exposure to Perfluoroalkyl Substances and Antibody Responses to SARS-CoV-2 mRNA Vaccine-an Observational Study in Adults from Ronneby, Sweden.
+08	Dense	7	PMC1240401	1	Vaccine-induced antibody responses as parameters of the influence of endogenous and environmental factors.
+08	Dense	8	PMC4181915	1	Perfluoroalkyl chemicals and asthma among children 12-19 years of age: NHANES (1999-2008).
+08	Dense	9	PMC1566588	0	Look, Ma! No pneumococcus!
+08	Dense	10	PMC8865090	0	Current Breast Milk PFAS Levels in the United States and Canada: After All This Time, Why Don't We Know More?
+08	Hybrid	1	PMC5744724	2	Serum Vaccine Antibody Concentrations in Adolescents Exposed to Perfluorinated Compounds.
+08	Hybrid	2	PMC7416537	2	Serum Perfluoroalkyl Substances, Vaccine Responses, and Morbidity in a Cohort of Guinea-Bissau Children.
+08	Hybrid	3	PMC10750888	2	Prenatal Exposure to Poly- and Perfluoroalkyl Substances (2009-2014) and Vaccine Antibody Titers of Measles, Mumps, Rubella, and Varicella in Children Four to Eight Years Old from the Healthy Start Cohort.
+08	Hybrid	4	PMC10424820	1	High Exposure to Perfluoroalkyl Substances and Antibody Responses to SARS-CoV-2 mRNA Vaccine-an Observational Study in Adults from Ronneby, Sweden.
+08	Hybrid	5	PMC2957925	1	Serum concentrations of antibodies against vaccine toxoids in children exposed perinatally to immunotoxicants.
+08	Hybrid	6	PMC1240401	1	Vaccine-induced antibody responses as parameters of the influence of endogenous and environmental factors.
+08	Hybrid	7	PMC1566588	0	Look, Ma! No pneumococcus!
+08	Hybrid	8	PMC5743616	1	Humoral Immunity in Arsenic-Exposed Children in Rural Bangladesh: Total Immunoglobulins and Vaccine-Specific Antibodies.
+08	Hybrid	9	PMC8865090	0	Current Breast Milk PFAS Levels in the United States and Canada: After All This Time, Why Don't We Know More?
+08	Hybrid	10	PMC4892928	1	A Birth Cohort Study of Maternal and Infant Serum PCB-153 and DDE Concentrations and Responses to Infant Tuberculosis Vaccination.
+08	Final	1	PMC5744724	2	Serum Vaccine Antibody Concentrations in Adolescents Exposed to Perfluorinated Compounds.
+08	Final	2	PMC10750888	2	Prenatal Exposure to Poly- and Perfluoroalkyl Substances (2009-2014) and Vaccine Antibody Titers of Measles, Mumps, Rubella, and Varicella in Children Four to Eight Years Old from the Healthy Start Cohort.
+08	Final	3	PMC7416537	2	Serum Perfluoroalkyl Substances, Vaccine Responses, and Morbidity in a Cohort of Guinea-Bissau Children.
+08	Final	4	PMC10424820	1	High Exposure to Perfluoroalkyl Substances and Antibody Responses to SARS-CoV-2 mRNA Vaccine-an Observational Study in Adults from Ronneby, Sweden.
+08	Final	5	PMC2957925	1	Serum concentrations of antibodies against vaccine toxoids in children exposed perinatally to immunotoxicants.
+08	Final	6	PMC5915205	0	Prenatal Exposure to Perfluoroalkyl Substances and Cardiometabolic Risk in Children from the Spanish INMA Birth Cohort Study.
+08	Final	7	PMC10653211	0	Prenatal Exposure to Perfluoroalkyl Substances and Child Behavior at Age 12: A PELAGIE Mother-Child Cohort Study.
+08	Final	8	PMC6014693	0	Prenatal Maternal Serum Concentrations of Per- and Polyfluoroalkyl Substances in Association with Autism Spectrum Disorder and Intellectual Disability.
+08	Final	9	PMC4977043	0	Perfluoroalkyl Substances, Sex Hormones, and Insulin-like Growth Factor-1 at 6-9 Years of Age: A Cross-Sectional Analysis within the C8 Health Project.
+08	Final	10	PMC8791068	0	Prenatal Exposure to Per- and Polyfluoroalkyl Substances and Facial Features at 5 Years of Age: A Study from the Danish National Birth Cohort.
+08	Depth10	1	PMC5744724	2	Serum Vaccine Antibody Concentrations in Adolescents Exposed to Perfluorinated Compounds.
+08	Depth10	2	PMC10750888	2	Prenatal Exposure to Poly- and Perfluoroalkyl Substances (2009-2014) and Vaccine Antibody Titers of Measles, Mumps, Rubella, and Varicella in Children Four to Eight Years Old from the Healthy Start Cohort.
+08	Depth10	3	PMC7416537	2	Serum Perfluoroalkyl Substances, Vaccine Responses, and Morbidity in a Cohort of Guinea-Bissau Children.
+08	Depth10	4	PMC10424820	1	High Exposure to Perfluoroalkyl Substances and Antibody Responses to SARS-CoV-2 mRNA Vaccine-an Observational Study in Adults from Ronneby, Sweden.
+08	Depth10	5	PMC2957925	1	Serum concentrations of antibodies against vaccine toxoids in children exposed perinatally to immunotoxicants.
+08	Depth10	6	PMC5743616	1	Humoral Immunity in Arsenic-Exposed Children in Rural Bangladesh: Total Immunoglobulins and Vaccine-Specific Antibodies.
+08	Depth10	7	PMC8865090	0	Current Breast Milk PFAS Levels in the United States and Canada: After All This Time, Why Don't We Know More?
+08	Depth10	8	PMC4892928	1	A Birth Cohort Study of Maternal and Infant Serum PCB-153 and DDE Concentrations and Responses to Infant Tuberculosis Vaccination.
+08	Depth10	9	PMC1240401	1	Vaccine-induced antibody responses as parameters of the influence of endogenous and environmental factors.
+08	Depth10	10	PMC1566588	0	Look, Ma! No pneumococcus!
+09	BM25	1	PMC1367825	2	Pesticides and Parkinson's disease--is there a link?
+09	BM25	2	PMC2799466	2	Well-water consumption and Parkinson's disease in rural California.
+09	BM25	3	PMC4629732	2	Association of Parkinson's Disease and Its Subtypes with Agricultural Pesticide Exposures in Men: A Case-Control Study in France.
+09	BM25	4	PMC2702414	2	Dopamine transporter genetic variants and pesticides in Parkinson's disease.
+09	BM25	5	PMC4858402	2	Organophosphate Pesticide Exposures, Nitric Oxide Synthase Gene Variants, and Gene-Pesticide Interactions in a Case-Control Study of Parkinson's Disease, California (USA).
+09	BM25	6	PMC5089875	2	Neurotoxicity of the Parkinson Disease-Associated Pesticide Ziram Is Synuclein-Dependent in Zebrafish Embryos.
+09	BM25	7	PMC3295350	2	Is pesticide use related to Parkinson disease? Some clues to heterogeneity in study results.
+09	BM25	8	PMC1280413	2	Developmental pesticide models of the Parkinson disease phenotype.
+09	BM25	9	PMC11098008	2	Data-Driven Characterization of Genetic Variability in Disease Pathways and Pesticide-Induced Nervous System Disease in the United States Population.
+09	BM25	10	PMC1247187	2	Association of pesticide exposure with neurologic dysfunction and disease.
+09	Dense	1	PMC1367825	2	Pesticides and Parkinson's disease--is there a link?
+09	Dense	2	PMC3295350	2	Is pesticide use related to Parkinson disease? Some clues to heterogeneity in study results.
+09	Dense	3	PMC4629732	2	Association of Parkinson's Disease and Its Subtypes with Agricultural Pesticide Exposures in Men: A Case-Control Study in France.
+09	Dense	4	PMC3114824	2	Rotenone, paraquat, and Parkinson's disease.
+09	Dense	5	PMC1280413	2	Developmental pesticide models of the Parkinson disease phenotype.
+09	Dense	6	PMC4858402	2	Organophosphate Pesticide Exposures, Nitric Oxide Synthase Gene Variants, and Gene-Pesticide Interactions in a Case-Control Study of Parkinson's Disease, California (USA).
+09	Dense	7	PMC5089875	2	Neurotoxicity of the Parkinson Disease-Associated Pesticide Ziram Is Synuclein-Dependent in Zebrafish Embryos.
+09	Dense	8	PMC2702414	2	Dopamine transporter genetic variants and pesticides in Parkinson's disease.
+09	Dense	9	PMC1241555	2	Parkinson's disease and exposure to infectious agents and pesticides and the occurrence of brain injuries: role of neuroinflammation.
+09	Dense	10	PMC1257649	1	Neurologic symptoms in licensed private pesticide applicators in the agricultural health study.
+09	Hybrid	1	PMC1367825	2	Pesticides and Parkinson's disease--is there a link?
+09	Hybrid	2	PMC4629732	2	Association of Parkinson's Disease and Its Subtypes with Agricultural Pesticide Exposures in Men: A Case-Control Study in France.
+09	Hybrid	3	PMC3295350	2	Is pesticide use related to Parkinson disease? Some clues to heterogeneity in study results.
+09	Hybrid	4	PMC4858402	2	Organophosphate Pesticide Exposures, Nitric Oxide Synthase Gene Variants, and Gene-Pesticide Interactions in a Case-Control Study of Parkinson's Disease, California (USA).
+09	Hybrid	5	PMC2702414	2	Dopamine transporter genetic variants and pesticides in Parkinson's disease.
+09	Hybrid	6	PMC1280413	2	Developmental pesticide models of the Parkinson disease phenotype.
+09	Hybrid	7	PMC5089875	2	Neurotoxicity of the Parkinson Disease-Associated Pesticide Ziram Is Synuclein-Dependent in Zebrafish Embryos.
+09	Hybrid	8	PMC2799466	2	Well-water consumption and Parkinson's disease in rural California.
+09	Hybrid	9	PMC3114824	2	Rotenone, paraquat, and Parkinson's disease.
+09	Hybrid	10	PMC1247187	2	Association of pesticide exposure with neurologic dysfunction and disease.
+09	Final	1	PMC1367825	2	Pesticides and Parkinson's disease--is there a link?
+09	Final	2	PMC3295350	2	Is pesticide use related to Parkinson disease? Some clues to heterogeneity in study results.
+09	Final	3	PMC1241555	2	Parkinson's disease and exposure to infectious agents and pesticides and the occurrence of brain injuries: role of neuroinflammation.
+09	Final	4	PMC4629732	2	Association of Parkinson's Disease and Its Subtypes with Agricultural Pesticide Exposures in Men: A Case-Control Study in France.
+09	Final	5	PMC1280413	2	Developmental pesticide models of the Parkinson disease phenotype.
+09	Final	6	PMC4858402	2	Organophosphate Pesticide Exposures, Nitric Oxide Synthase Gene Variants, and Gene-Pesticide Interactions in a Case-Control Study of Parkinson's Disease, California (USA).
+09	Final	7	PMC2702414	2	Dopamine transporter genetic variants and pesticides in Parkinson's disease.
+09	Final	8	PMC2799466	2	Well-water consumption and Parkinson's disease in rural California.
+09	Final	9	PMC5089875	2	Neurotoxicity of the Parkinson Disease-Associated Pesticide Ziram Is Synuclein-Dependent in Zebrafish Embryos.
+09	Final	10	PMC1280408	2	The role of early life environmental risk factors in Parkinson disease: what is the evidence?
+09	Depth10	1	PMC1367825	2	Pesticides and Parkinson's disease--is there a link?
+09	Depth10	2	PMC3295350	2	Is pesticide use related to Parkinson disease? Some clues to heterogeneity in study results.
+09	Depth10	3	PMC4629732	2	Association of Parkinson's Disease and Its Subtypes with Agricultural Pesticide Exposures in Men: A Case-Control Study in France.
+09	Depth10	4	PMC1280413	2	Developmental pesticide models of the Parkinson disease phenotype.
+09	Depth10	5	PMC4858402	2	Organophosphate Pesticide Exposures, Nitric Oxide Synthase Gene Variants, and Gene-Pesticide Interactions in a Case-Control Study of Parkinson's Disease, California (USA).
+09	Depth10	6	PMC2702414	2	Dopamine transporter genetic variants and pesticides in Parkinson's disease.
+09	Depth10	7	PMC2799466	2	Well-water consumption and Parkinson's disease in rural California.
+09	Depth10	8	PMC5089875	2	Neurotoxicity of the Parkinson Disease-Associated Pesticide Ziram Is Synuclein-Dependent in Zebrafish Embryos.
+09	Depth10	9	PMC3114824	2	Rotenone, paraquat, and Parkinson's disease.
+09	Depth10	10	PMC1247187	2	Association of pesticide exposure with neurologic dysfunction and disease.
+10	BM25	1	PMC6071739	1	Evaluating the Association between Artificial Light-at-Night Exposure and Breast and Prostate Cancer Risk in Spain (MCC-Spain Study).
+10	BM25	2	PMC1566357	1	Industrialization, electromagnetic fields, and breast cancer risk.
+10	BM25	3	PMC5783660	1	Outdoor Light at Night and Breast Cancer Incidence in the Nurses' Health Study II.
+10	BM25	4	PMC1241454	0	Bone resorption is affected by follicular phase length in female rotating shift workers.
+10	BM25	5	PMC1240310	1	Examination of the melatonin hypothesis in women exposed at night to EMF or bright light.
+10	BM25	6	PMC1469562	1	The melatonin hypothesis: electric power and breast cancer.
+10	BM25	7	PMC1518981	0	Hormones and breast and endometrial cancers: preventive strategies and future research.
+10	BM25	8	PMC6066348	0	Associations between Personal Care Product Use Patterns and Breast Cancer Risk among White and Black Women in the Sister Study.
+10	BM25	9	PMC1241551	0	Environmental pollutants and breast cancer.
+10	BM25	10	PMC1519938	0	Impact of environment, stress, occupational, and other hazards on sexuality and sexual behavior.
+10	Dense	1	PMC6071739	1	Evaluating the Association between Artificial Light-at-Night Exposure and Breast and Prostate Cancer Risk in Spain (MCC-Spain Study).
+10	Dense	2	PMC5783660	1	Outdoor Light at Night and Breast Cancer Incidence in the Nurses' Health Study II.
+10	Dense	3	PMC1240310	1	Examination of the melatonin hypothesis in women exposed at night to EMF or bright light.
+10	Dense	4	PMC1566357	1	Industrialization, electromagnetic fields, and breast cancer risk.
+10	Dense	5	PMC1469562	1	The melatonin hypothesis: electric power and breast cancer.
+10	Dense	6	PMC1964886	1	Meeting report: the role of environmental lighting and circadian disruption in cancer and other diseases.
+10	Dense	7	PMC2556919	0	Effects of 50- or 60-hertz, 100 microT magnetic field exposure in the DMBA mammary cancer model in Sprague-Dawley rats: possible explanations for different results from two laboratories.
+10	Dense	8	PMC2649231	0	Occupational exposure to polychlorinated biphenyls and risk of breast cancer.
+10	Dense	9	PMC1469904	0	Is there an association between exposure to environmental estrogens and breast cancer?
+10	Dense	10	PMC10836586	0	Personal Care Product Use during Puberty and Incident Breast Cancer among Black, Hispanic/Latina, and White Women in a Prospective US-Wide Cohort.
+10	Hybrid	1	PMC6071739	1	Evaluating the Association between Artificial Light-at-Night Exposure and Breast and Prostate Cancer Risk in Spain (MCC-Spain Study).
+10	Hybrid	2	PMC5783660	1	Outdoor Light at Night and Breast Cancer Incidence in the Nurses' Health Study II.
+10	Hybrid	3	PMC1566357	1	Industrialization, electromagnetic fields, and breast cancer risk.
+10	Hybrid	4	PMC1240310	1	Examination of the melatonin hypothesis in women exposed at night to EMF or bright light.
+10	Hybrid	5	PMC1469562	1	The melatonin hypothesis: electric power and breast cancer.
+10	Hybrid	6	PMC1533169	0	Rethinking breast cancer risk and the environment: the case for the precautionary principle.
+10	Hybrid	7	PMC1518981	0	Hormones and breast and endometrial cancers: preventive strategies and future research.
+10	Hybrid	8	PMC1241551	0	Environmental pollutants and breast cancer.
+10	Hybrid	9	PMC1241454	0	Bone resorption is affected by follicular phase length in female rotating shift workers.
+10	Hybrid	10	PMC2516595	0	Community- and individual-level socioeconomic status and breast cancer risk: multilevel modeling on Cape Cod, Massachusetts.
+10	Final	1	PMC6071739	1	Evaluating the Association between Artificial Light-at-Night Exposure and Breast and Prostate Cancer Risk in Spain (MCC-Spain Study).
+10	Final	2	PMC5783660	1	Outdoor Light at Night and Breast Cancer Incidence in the Nurses' Health Study II.
+10	Final	3	PMC1566357	1	Industrialization, electromagnetic fields, and breast cancer risk.
+10	Final	4	PMC1469562	1	The melatonin hypothesis: electric power and breast cancer.
+10	Final	5	PMC1240310	1	Examination of the melatonin hypothesis in women exposed at night to EMF or bright light.
+10	Final	6	PMC1241454	0	Bone resorption is affected by follicular phase length in female rotating shift workers.
+10	Final	7	PMC1518981	0	Hormones and breast and endometrial cancers: preventive strategies and future research.
+10	Final	8	PMC1469902	0	Endogenous estrogens and breast cancer risk: the case for prospective cohort studies.
+10	Final	9	PMC2866672	0	Maternal dioxin exposure combined with a diet high in fat increases mammary cancer incidence in mice.
+10	Final	10	PMC6066348	0	Associations between Personal Care Product Use Patterns and Breast Cancer Risk among White and Black Women in the Sister Study.
+10	Depth10	1	PMC6071739	1	Evaluating the Association between Artificial Light-at-Night Exposure and Breast and Prostate Cancer Risk in Spain (MCC-Spain Study).
+10	Depth10	2	PMC5783660	1	Outdoor Light at Night and Breast Cancer Incidence in the Nurses' Health Study II.
+10	Depth10	3	PMC1566357	1	Industrialization, electromagnetic fields, and breast cancer risk.
+10	Depth10	4	PMC1469562	1	The melatonin hypothesis: electric power and breast cancer.
+10	Depth10	5	PMC1240310	1	Examination of the melatonin hypothesis in women exposed at night to EMF or bright light.
+10	Depth10	6	PMC1241454	0	Bone resorption is affected by follicular phase length in female rotating shift workers.
+10	Depth10	7	PMC1518981	0	Hormones and breast and endometrial cancers: preventive strategies and future research.
+10	Depth10	8	PMC2516595	0	Community- and individual-level socioeconomic status and breast cancer risk: multilevel modeling on Cape Cod, Massachusetts.
+10	Depth10	9	PMC1241551	0	Environmental pollutants and breast cancer.
+10	Depth10	10	PMC1533169	0	Rethinking breast cancer risk and the environment: the case for the precautionary principle.
+11	BM25	1	PMC1469882	2	Association between air pollution and low birth weight: a community-based study.
+11	BM25	2	PMC1241722	2	Association between gaseous ambient air pollutants and adverse pregnancy outcomes in Vancouver, Canada.
+11	BM25	3	PMC4559955	2	Differences in Birth Weight Associated with the 2008 Beijing Olympics Air Pollution Reduction: Results from a Natural Experiment.
+11	BM25	4	PMC2721879	2	Association between GIS-based exposure to urban air pollution during pregnancy and birth weight in the INMA Sabadell Cohort.
+11	BM25	5	PMC3230392	2	Residential exposure to outdoor air pollution during pregnancy and anthropometric measures at birth in a multicenter cohort in Spain.
+11	BM25	6	PMC3094429	2	Ambient air pollution and birth weight in full-term infants in Atlanta, 1994-2004.
+11	BM25	7	PMC1637893	2	Outdoor air pollution, low birth weight, and prematurity.
+11	BM25	8	PMC1964922	2	Traffic-related atmospheric pollutants levels during pregnancy and offspring's term birth weight: a study relying on a land-use regression exposure model.
+11	BM25	9	PMC3261932	2	Air pollution exposure during pregnancy, ultrasound measures of fetal growth, and adverse birth outcomes: a prospective cohort study.
+11	BM25	10	PMC3222970	2	The International Collaboration on Air Pollution and Pregnancy Outcomes: initial results.
+11	Dense	1	PMC1469882	2	Association between air pollution and low birth weight: a community-based study.
+11	Dense	2	PMC3094429	2	Ambient air pollution and birth weight in full-term infants in Atlanta, 1994-2004.
+11	Dense	3	PMC1637893	2	Outdoor air pollution, low birth weight, and prematurity.
+11	Dense	4	PMC1241722	2	Association between gaseous ambient air pollutants and adverse pregnancy outcomes in Vancouver, Canada.
+11	Dense	5	PMC3621183	2	Maternal exposure to particulate air pollution and term birth weight: a multi-country evaluation of effect and heterogeneity.
+11	Dense	6	PMC3984219	2	Outdoor air pollution, preterm birth, and low birth weight: analysis of the world health organization global survey on maternal and perinatal health.
+11	Dense	7	PMC3261932	2	Air pollution exposure during pregnancy, ultrasound measures of fetal growth, and adverse birth outcomes: a prospective cohort study.
+11	Dense	8	PMC1913584	2	Ambient air pollution and low birth weight in Connecticut and Massachusetts.
+11	Dense	9	PMC1278474	2	Ambient air pollution and pregnancy outcomes: a review of the literature.
+11	Dense	10	PMC1310931	2	Birth outcomes and prenatal exposure to ozone, carbon monoxide, and particulate matter: results from the Children's Health Study.
+11	Hybrid	1	PMC1469882	2	Association between air pollution and low birth weight: a community-based study.
+11	Hybrid	2	PMC1241722	2	Association between gaseous ambient air pollutants and adverse pregnancy outcomes in Vancouver, Canada.
+11	Hybrid	3	PMC3094429	2	Ambient air pollution and birth weight in full-term infants in Atlanta, 1994-2004.
+11	Hybrid	4	PMC1637893	2	Outdoor air pollution, low birth weight, and prematurity.
+11	Hybrid	5	PMC3230392	2	Residential exposure to outdoor air pollution during pregnancy and anthropometric measures at birth in a multicenter cohort in Spain.
+11	Hybrid	6	PMC3621183	2	Maternal exposure to particulate air pollution and term birth weight: a multi-country evaluation of effect and heterogeneity.
+11	Hybrid	7	PMC3261932	2	Air pollution exposure during pregnancy, ultrasound measures of fetal growth, and adverse birth outcomes: a prospective cohort study.
+11	Hybrid	8	PMC2721879	2	Association between GIS-based exposure to urban air pollution during pregnancy and birth weight in the INMA Sabadell Cohort.
+11	Hybrid	9	PMC1278474	2	Ambient air pollution and pregnancy outcomes: a review of the literature.
+11	Hybrid	10	PMC1964922	2	Traffic-related atmospheric pollutants levels during pregnancy and offspring's term birth weight: a study relying on a land-use regression exposure model.
+11	Final	1	PMC1469882	2	Association between air pollution and low birth weight: a community-based study.
+11	Final	2	PMC2367679	2	A cohort study of traffic-related air pollution impacts on birth outcomes.
+11	Final	3	PMC1241722	2	Association between gaseous ambient air pollutants and adverse pregnancy outcomes in Vancouver, Canada.
+11	Final	4	PMC3621183	2	Maternal exposure to particulate air pollution and term birth weight: a multi-country evaluation of effect and heterogeneity.
+11	Final	5	PMC3094429	2	Ambient air pollution and birth weight in full-term infants in Atlanta, 1994-2004.
+11	Final	6	PMC1637893	2	Outdoor air pollution, low birth weight, and prematurity.
+11	Final	7	PMC2721879	2	Association between GIS-based exposure to urban air pollution during pregnancy and birth weight in the INMA Sabadell Cohort.
+11	Final	8	PMC1913584	2	Ambient air pollution and low birth weight in Connecticut and Massachusetts.
+11	Final	9	PMC3261935	2	Traffic-related air toxics and term low birth weight in Los Angeles County, California.
+11	Final	10	PMC3222970	2	The International Collaboration on Air Pollution and Pregnancy Outcomes: initial results.
+11	Depth10	1	PMC1469882	2	Association between air pollution and low birth weight: a community-based study.
+11	Depth10	2	PMC1241722	2	Association between gaseous ambient air pollutants and adverse pregnancy outcomes in Vancouver, Canada.
+11	Depth10	3	PMC3621183	2	Maternal exposure to particulate air pollution and term birth weight: a multi-country evaluation of effect and heterogeneity.
+11	Depth10	4	PMC3094429	2	Ambient air pollution and birth weight in full-term infants in Atlanta, 1994-2004.
+11	Depth10	5	PMC1637893	2	Outdoor air pollution, low birth weight, and prematurity.
+11	Depth10	6	PMC2721879	2	Association between GIS-based exposure to urban air pollution during pregnancy and birth weight in the INMA Sabadell Cohort.
+11	Depth10	7	PMC3230392	2	Residential exposure to outdoor air pollution during pregnancy and anthropometric measures at birth in a multicenter cohort in Spain.
+11	Depth10	8	PMC1278474	2	Ambient air pollution and pregnancy outcomes: a review of the literature.
+11	Depth10	9	PMC3261932	2	Air pollution exposure during pregnancy, ultrasound measures of fetal growth, and adverse birth outcomes: a prospective cohort study.
+11	Depth10	10	PMC1964922	2	Traffic-related atmospheric pollutants levels during pregnancy and offspring's term birth weight: a study relying on a land-use regression exposure model.
+12	BM25	1	PMC1519714	2	Identification of subpopulations that are sensitive to ozone exposure: use of end points currently available and potential use of laboratory-based end points under development.
+12	BM25	2	PMC4384199	2	Interaction effects of temperature and ozone on lung function and markers of systemic inflammation, coagulation, and fibrinolysis: a crossover study of healthy young volunteers.
+12	BM25	3	PMC1519718	1	The role of ozone exposure in the epidemiology of asthma.
+12	BM25	4	PMC1469279	2	The effects of ambient ozone on lung function in children: a reanalysis of six summer camp studies.
+12	BM25	5	PMC1566506	2	Long-term residence in areas of high ozone: associations with respiratory health in a nationwide sample of nonsmoking young adults [dsee comments].
+12	BM25	6	PMC1519695	1	Introduction to working group on tropospheric ozone, Health Effects Institute environmental epidemiology planning project.
+12	BM25	7	PMC1519710	1	Use of human lung tissue for studies of structural changes associated with chronic ozone exposure: opportunities and critical issues.
+12	BM25	8	PMC1566719	2	Short-term effect of ozone on the pulmonary function of children in primary school.
+12	BM25	9	PMC2516571	2	Effects of exposure to 0.06 ppm ozone on FEV1 in humans: a secondary analysis of existing data.
+12	BM25	10	PMC1253671	1	Pulmonary epithelial integrity in children: relationship to ambient ozone exposure and swimming pool attendance.
+12	Dense	1	PMC1519718	1	The role of ozone exposure in the epidemiology of asthma.
+12	Dense	2	PMC1519710	1	Use of human lung tissue for studies of structural changes associated with chronic ozone exposure: opportunities and critical issues.
+12	Dense	3	PMC1469279	2	The effects of ambient ozone on lung function in children: a reanalysis of six summer camp studies.
+12	Dense	4	PMC1519692	1	Summary of papers and research recommendations of Working Group on Tropospheric Ozone, Health Effects Institute environmental epidemiology planning project.
+12	Dense	5	PMC1567478	1	Modulation of bronchial epithelial cell barrier function by in vitro ozone exposure.
+12	Dense	6	PMC1638141	1	Serum clara cell protein: a sensitive biomarker of increased lung epithelium permeability caused by ambient ozone.
+12	Dense	7	PMC2516571	2	Effects of exposure to 0.06 ppm ozone on FEV1 in humans: a secondary analysis of existing data.
+12	Dense	8	PMC1566968	1	Pulmonary and hepatic effects of inhaled ozone in rats.
+12	Dense	9	PMC1240587	1	Effects of ozone and endotoxin coexposure on rat airway epithelium: potentiation of toxicant-induced alterations.
+12	Dense	10	PMC1518839	1	Effect of ozone on respiratory responses in subjects with asthma.
+12	Hybrid	1	PMC1519718	1	The role of ozone exposure in the epidemiology of asthma.
+12	Hybrid	2	PMC1469279	2	The effects of ambient ozone on lung function in children: a reanalysis of six summer camp studies.
+12	Hybrid	3	PMC1519710	1	Use of human lung tissue for studies of structural changes associated with chronic ozone exposure: opportunities and critical issues.
+12	Hybrid	4	PMC2516571	2	Effects of exposure to 0.06 ppm ozone on FEV1 in humans: a secondary analysis of existing data.
+12	Hybrid	5	PMC1519714	2	Identification of subpopulations that are sensitive to ozone exposure: use of end points currently available and potential use of laboratory-based end points under development.
+12	Hybrid	6	PMC1638141	1	Serum clara cell protein: a sensitive biomarker of increased lung epithelium permeability caused by ambient ozone.
+12	Hybrid	7	PMC1519695	1	Introduction to working group on tropospheric ozone, Health Effects Institute environmental epidemiology planning project.
+12	Hybrid	8	PMC1567478	1	Modulation of bronchial epithelial cell barrier function by in vitro ozone exposure.
+12	Hybrid	9	PMC1566506	2	Long-term residence in areas of high ozone: associations with respiratory health in a nationwide sample of nonsmoking young adults [dsee comments].
+12	Hybrid	10	PMC4384199	2	Interaction effects of temperature and ozone on lung function and markers of systemic inflammation, coagulation, and fibrinolysis: a crossover study of healthy young volunteers.
+12	Final	1	PMC2516571	2	Effects of exposure to 0.06 ppm ozone on FEV1 in humans: a secondary analysis of existing data.
+12	Final	2	PMC1519710	1	Use of human lung tissue for studies of structural changes associated with chronic ozone exposure: opportunities and critical issues.
+12	Final	3	PMC4384199	2	Interaction effects of temperature and ozone on lung function and markers of systemic inflammation, coagulation, and fibrinolysis: a crossover study of healthy young volunteers.
+12	Final	4	PMC1469279	2	The effects of ambient ozone on lung function in children: a reanalysis of six summer camp studies.
+12	Final	5	PMC1519718	1	The role of ozone exposure in the epidemiology of asthma.
+12	Final	6	PMC1519714	2	Identification of subpopulations that are sensitive to ozone exposure: use of end points currently available and potential use of laboratory-based end points under development.
+12	Final	7	PMC1518839	1	Effect of ozone on respiratory responses in subjects with asthma.
+12	Final	8	PMC1367833	1	Effects of multiday exposure to ozone on airway inflammation as determined using sputum induction.
+12	Final	9	PMC2679614	2	Acute effects of air pollution on pulmonary function, airway inflammation, and oxidative stress in asthmatic children.
+12	Final	10	PMC1638141	1	Serum clara cell protein: a sensitive biomarker of increased lung epithelium permeability caused by ambient ozone.
+12	Depth10	1	PMC2516571	2	Effects of exposure to 0.06 ppm ozone on FEV1 in humans: a secondary analysis of existing data.
+12	Depth10	2	PMC1519710	1	Use of human lung tissue for studies of structural changes associated with chronic ozone exposure: opportunities and critical issues.
+12	Depth10	3	PMC4384199	2	Interaction effects of temperature and ozone on lung function and markers of systemic inflammation, coagulation, and fibrinolysis: a crossover study of healthy young volunteers.
+12	Depth10	4	PMC1469279	2	The effects of ambient ozone on lung function in children: a reanalysis of six summer camp studies.
+12	Depth10	5	PMC1519718	1	The role of ozone exposure in the epidemiology of asthma.
+12	Depth10	6	PMC1519714	2	Identification of subpopulations that are sensitive to ozone exposure: use of end points currently available and potential use of laboratory-based end points under development.
+12	Depth10	7	PMC1638141	1	Serum clara cell protein: a sensitive biomarker of increased lung epithelium permeability caused by ambient ozone.
+12	Depth10	8	PMC1519695	1	Introduction to working group on tropospheric ozone, Health Effects Institute environmental epidemiology planning project.
+12	Depth10	9	PMC1567478	1	Modulation of bronchial epithelial cell barrier function by in vitro ozone exposure.
+12	Depth10	10	PMC1566506	2	Long-term residence in areas of high ozone: associations with respiratory health in a nationwide sample of nonsmoking young adults [dsee comments].
+13	BM25	1	PMC1241955	0	Storage of serum in plastic and glass containers may alter the serum concentration of polychlorinated biphenyls.
+13	BM25	2	PMC1519121	1	Xenoestrogens released from lacquer coatings in food cans.
+13	BM25	3	PMC2854718	1	Polyethylene terephthalate may yield endocrine disruptors.
+13	BM25	4	PMC11268133	0	Forever Pesticides: A Growing Source of PFAS Contamination in the Environment.
+13	BM25	5	PMC3222987	1	Most plastic products release estrogenic chemicals: a potential health problem that can be solved.
+13	BM25	6	PMC2737011	2	Polycarbonate bottle use and urinary bisphenol A concentrations.
+13	BM25	7	PMC1257590	0	The environmental estrogen bisphenol a inhibits estradiol-induced hippocampal synaptogenesis.
+13	BM25	8	PMC1278476	1	Urinary concentrations of bisphenol A and 4-nonylphenol in a human reference population.
+13	BM25	9	PMC3223004	2	Food packaging and bisphenol A and bis(2-ethyhexyl) phthalate exposure: findings from a dietary intervention.
+13	BM25	10	PMC1242051	0	The mouse uterotrophic assay: a reevaluation of its validity in assessing the estrogenicity of bisphenol A.
+13	Dense	1	PMC2854718	1	Polyethylene terephthalate may yield endocrine disruptors.
+13	Dense	2	PMC2737011	2	Polycarbonate bottle use and urinary bisphenol A concentrations.
+13	Dense	3	PMC1240170	0	An unusual case of organophosphate intoxication of a worker in a plastic bottle recycling plant: an important reminder.
+13	Dense	4	PMC8101928	0	The Kidney-Related Effects of Polystyrene Microplastics on Human Kidney Proximal Tubular Epithelial Cells HK-2 and Male C57BL/6 Mice.
+13	Dense	5	PMC8791070	0	A Children's Health Perspective on Nano- and Microplastics.
+13	Dense	6	PMC1241955	0	Storage of serum in plastic and glass containers may alter the serum concentration of polychlorinated biphenyls.
+13	Dense	7	PMC1241290	0	Urinary p-nitrophenol as a biomarker of household exposure to methyl parathion.
+13	Dense	8	PMC1570064	0	Exposure to phthalates in neonatal intensive care unit infants: urinary concentrations of monoesters and oxidative metabolites.
+13	Dense	9	PMC2679610	0	Exposure to bisphenol A and other phenols in neonatal intensive care unit premature infants.
+13	Dense	10	PMC3223004	2	Food packaging and bisphenol A and bis(2-ethyhexyl) phthalate exposure: findings from a dietary intervention.
+13	Hybrid	1	PMC2854718	1	Polyethylene terephthalate may yield endocrine disruptors.
+13	Hybrid	2	PMC1241955	0	Storage of serum in plastic and glass containers may alter the serum concentration of polychlorinated biphenyls.
+13	Hybrid	3	PMC2737011	2	Polycarbonate bottle use and urinary bisphenol A concentrations.
+13	Hybrid	4	PMC3223004	2	Food packaging and bisphenol A and bis(2-ethyhexyl) phthalate exposure: findings from a dietary intervention.
+13	Hybrid	5	PMC8791070	0	A Children's Health Perspective on Nano- and Microplastics.
+13	Hybrid	6	PMC1519121	1	Xenoestrogens released from lacquer coatings in food cans.
+13	Hybrid	7	PMC1241572	0	Bisphenol A is released from used polycarbonate animal cages into water at room temperature.
+13	Hybrid	8	PMC3222987	1	Most plastic products release estrogenic chemicals: a potential health problem that can be solved.
+13	Hybrid	9	PMC1280330	1	An extensive new literature concerning low-dose effects of bisphenol A shows the need for a new risk assessment.
+13	Hybrid	10	PMC5915200	1	Scientific Challenges in the Risk Assessment of Food Contact Materials.
+13	Final	1	PMC3223004	2	Food packaging and bisphenol A and bis(2-ethyhexyl) phthalate exposure: findings from a dietary intervention.
+13	Final	2	PMC2737011	2	Polycarbonate bottle use and urinary bisphenol A concentrations.
+13	Final	3	PMC1278476	1	Urinary concentrations of bisphenol A and 4-nonylphenol in a human reference population.
+13	Final	4	PMC2854718	1	Polyethylene terephthalate may yield endocrine disruptors.
+13	Final	5	PMC1519121	1	Xenoestrogens released from lacquer coatings in food cans.
+13	Final	6	PMC1257590	0	The environmental estrogen bisphenol a inhibits estradiol-induced hippocampal synaptogenesis.
+13	Final	7	PMC3222987	1	Most plastic products release estrogenic chemicals: a potential health problem that can be solved.
+13	Final	8	PMC2265044	0	Urinary concentrations of triclosan in the U.S. population: 2003-2004.
+13	Final	9	PMC1241955	0	Storage of serum in plastic and glass containers may alter the serum concentration of polychlorinated biphenyls.
+13	Final	10	PMC1242051	0	The mouse uterotrophic assay: a reevaluation of its validity in assessing the estrogenicity of bisphenol A.
+13	Depth10	1	PMC3223004	2	Food packaging and bisphenol A and bis(2-ethyhexyl) phthalate exposure: findings from a dietary intervention.
+13	Depth10	2	PMC2737011	2	Polycarbonate bottle use and urinary bisphenol A concentrations.
+13	Depth10	3	PMC2854718	1	Polyethylene terephthalate may yield endocrine disruptors.
+13	Depth10	4	PMC1519121	1	Xenoestrogens released from lacquer coatings in food cans.
+13	Depth10	5	PMC3222987	1	Most plastic products release estrogenic chemicals: a potential health problem that can be solved.
+13	Depth10	6	PMC1241955	0	Storage of serum in plastic and glass containers may alter the serum concentration of polychlorinated biphenyls.
+13	Depth10	7	PMC1241572	0	Bisphenol A is released from used polycarbonate animal cages into water at room temperature.
+13	Depth10	8	PMC5915200	1	Scientific Challenges in the Risk Assessment of Food Contact Materials.
+13	Depth10	9	PMC8791070	0	A Children's Health Perspective on Nano- and Microplastics.
+13	Depth10	10	PMC1280330	1	An extensive new literature concerning low-dose effects of bisphenol A shows the need for a new risk assessment.
+14	BM25	1	PMC2516590	2	Relation between cord blood mercury levels and early child development in a World Trade Center cohort.
+14	BM25	2	PMC1281283	2	Maternal fish consumption, hair mercury, and infant cognition in a U.S. Cohort.
+14	BM25	3	PMC1637830	2	Does methylmercury have a role in causing developmental disabilities in children?
+14	BM25	4	PMC1241922	1	Blood organic mercury and dietary mercury intake: National Health and Nutrition Examination Survey, 1999 and 2000.
+14	BM25	5	PMC1533142	2	Semiparametric modeling of age at achieving developmental milestones after prenatal exposure to methylmercury in the Seychelles child development study.
+14	BM25	6	PMC1637774	1	The influence of nutrition on methyl mercury intoxication.
+14	BM25	7	PMC1240448	1	Determinants of polychlorinated biphenyls and methylmercury exposure in inuit women of childbearing age.
+14	BM25	8	PMC1637982	2	Benchmark concentrations for methylmercury obtained from the Seychelles Child Development Study.
+14	BM25	9	PMC1253750	1	Mercury in commercial fish: optimizing individual choices to reduce risk.
+14	BM25	10	PMC3261933	1	Risks and benefits of consumption of Great Lakes fish.
+14	Dense	1	PMC1566697	1	More evidence of mercury effects in children.
+14	Dense	2	PMC3801454	1	Dietary predictors of maternal prenatal blood mercury levels in the ALSPAC birth cohort study.
+14	Dense	3	PMC1519577	2	Mercury: major issues in environmental health.
+14	Dense	4	PMC1241457	1	Methyl mercury and inorganic mercury in Swedish pregnant women and in cord blood: influence of fish consumption.
+14	Dense	5	PMC1569759	1	Mercury in the Umbilical Cord: Implications for Risk Assessment for Minamata Disease.
+14	Dense	6	PMC1533066	2	Prenatal methylmercury exposure and children: neurologic, developmental, and behavioral research.
+14	Dense	7	PMC1566671	2	Methylmercury neurotoxicity in Amazonian children downstream from gold mining.
+14	Dense	8	PMC1533142	2	Semiparametric modeling of age at achieving developmental milestones after prenatal exposure to methylmercury in the Seychelles child development study.
+14	Dense	9	PMC1469499	0	Exposure to mercury alters early activation events in fish leukocytes.
+14	Dense	10	PMC1849938	2	Separation of risks and benefits of seafood intake.
+14	Hybrid	1	PMC1533142	2	Semiparametric modeling of age at achieving developmental milestones after prenatal exposure to methylmercury in the Seychelles child development study.
+14	Hybrid	2	PMC1281283	2	Maternal fish consumption, hair mercury, and infant cognition in a U.S. Cohort.
+14	Hybrid	3	PMC1566671	2	Methylmercury neurotoxicity in Amazonian children downstream from gold mining.
+14	Hybrid	4	PMC1241457	1	Methyl mercury and inorganic mercury in Swedish pregnant women and in cord blood: influence of fish consumption.
+14	Hybrid	5	PMC1469499	0	Exposure to mercury alters early activation events in fish leukocytes.
+14	Hybrid	6	PMC1253750	1	Mercury in commercial fish: optimizing individual choices to reduce risk.
+14	Hybrid	7	PMC3801454	1	Dietary predictors of maternal prenatal blood mercury levels in the ALSPAC birth cohort study.
+14	Hybrid	8	PMC1637982	2	Benchmark concentrations for methylmercury obtained from the Seychelles Child Development Study.
+14	Hybrid	9	PMC1519577	2	Mercury: major issues in environmental health.
+14	Hybrid	10	PMC1241922	1	Blood organic mercury and dietary mercury intake: National Health and Nutrition Examination Survey, 1999 and 2000.
+14	Final	1	PMC2516590	2	Relation between cord blood mercury levels and early child development in a World Trade Center cohort.
+14	Final	2	PMC1533142	2	Semiparametric modeling of age at achieving developmental milestones after prenatal exposure to methylmercury in the Seychelles child development study.
+14	Final	3	PMC1281283	2	Maternal fish consumption, hair mercury, and infant cognition in a U.S. Cohort.
+14	Final	4	PMC1533066	2	Prenatal methylmercury exposure and children: neurologic, developmental, and behavioral research.
+14	Final	5	PMC1566671	2	Methylmercury neurotoxicity in Amazonian children downstream from gold mining.
+14	Final	6	PMC2831962	2	Blood mercury concentrations in CHARGE Study children with and without autism.
+14	Final	7	PMC1637830	2	Does methylmercury have a role in causing developmental disabilities in children?
+14	Final	8	PMC1253750	1	Mercury in commercial fish: optimizing individual choices to reduce risk.
+14	Final	9	PMC1469499	0	Exposure to mercury alters early activation events in fish leukocytes.
+14	Final	10	PMC1247476	1	Hair mercury levels in U.S. children and women of childbearing age: reference range data from NHANES 1999-2000.
+14	Depth10	1	PMC1533142	2	Semiparametric modeling of age at achieving developmental milestones after prenatal exposure to methylmercury in the Seychelles child development study.
+14	Depth10	2	PMC1281283	2	Maternal fish consumption, hair mercury, and infant cognition in a U.S. Cohort.
+14	Depth10	3	PMC1566671	2	Methylmercury neurotoxicity in Amazonian children downstream from gold mining.
+14	Depth10	4	PMC1253750	1	Mercury in commercial fish: optimizing individual choices to reduce risk.
+14	Depth10	5	PMC1469499	0	Exposure to mercury alters early activation events in fish leukocytes.
+14	Depth10	6	PMC1637982	2	Benchmark concentrations for methylmercury obtained from the Seychelles Child Development Study.
+14	Depth10	7	PMC1241457	1	Methyl mercury and inorganic mercury in Swedish pregnant women and in cord blood: influence of fish consumption.
+14	Depth10	8	PMC1519577	2	Mercury: major issues in environmental health.
+14	Depth10	9	PMC3801454	1	Dietary predictors of maternal prenatal blood mercury levels in the ALSPAC birth cohort study.
+14	Depth10	10	PMC1241922	1	Blood organic mercury and dietary mercury intake: National Health and Nutrition Examination Survey, 1999 and 2000.
+15	BM25	1	PMC1519048	1	Design issues in studies of radon and lung cancer: implications of the joint effect of smoking and radon.
+15	BM25	2	PMC3226486	1	A case-referent study of lung cancer and incense smoke, smoking, and residential radon in Chinese men.
+15	BM25	3	PMC6072010	1	Global Estimate of Lung Cancer Mortality Attributable to Residential Radon.
+15	BM25	4	PMC1567742	1	Shelter and indoor air in the twenty-first century--radon, smoking, and lung cancer risks.
+15	BM25	5	PMC1519515	1	Methodology issues in risk assessment for radon.
+15	BM25	6	PMC1566203	1	Estimating lung cancer risk with exposure to environmental tobacco smoke.
+15	BM25	7	PMC1518838	0	Radon exposure and cancers other than lung cancer in Swedish iron miners.
+15	BM25	8	PMC1518835	1	Cancer risks from exposure to radon in homes.
+15	BM25	9	PMC1566320	1	Exposure to atmospheric radon.
+15	BM25	10	PMC1570096	1	Lung cancer attributable to indoor radon exposure in france: impact of the risk models and uncertainty analysis.
+15	Dense	1	PMC1637678	1	Radon and lung cancer risk: taking stock at the millenium.
+15	Dense	2	PMC1519048	1	Design issues in studies of radon and lung cancer: implications of the joint effect of smoking and radon.
+15	Dense	3	PMC1518835	1	Cancer risks from exposure to radon in homes.
+15	Dense	4	PMC1570096	1	Lung cancer attributable to indoor radon exposure in france: impact of the risk models and uncertainty analysis.
+15	Dense	5	PMC1519515	1	Methodology issues in risk assessment for radon.
+15	Dense	6	PMC1519261	1	Effects of residential mobility on individual versus population risk of radon-related lung cancer.
+15	Dense	7	PMC4629742	0	Predictors of Indoor Radon Concentrations in Pennsylvania, 1989-2013.
+15	Dense	8	PMC1566320	1	Exposure to atmospheric radon.
+15	Dense	9	PMC1567742	1	Shelter and indoor air in the twenty-first century--radon, smoking, and lung cancer risks.
+15	Dense	10	PMC6072010	1	Global Estimate of Lung Cancer Mortality Attributable to Residential Radon.
+15	Hybrid	1	PMC1519048	1	Design issues in studies of radon and lung cancer: implications of the joint effect of smoking and radon.
+15	Hybrid	2	PMC1519515	1	Methodology issues in risk assessment for radon.
+15	Hybrid	3	PMC1518835	1	Cancer risks from exposure to radon in homes.
+15	Hybrid	4	PMC1637678	1	Radon and lung cancer risk: taking stock at the millenium.
+15	Hybrid	5	PMC6072010	1	Global Estimate of Lung Cancer Mortality Attributable to Residential Radon.
+15	Hybrid	6	PMC1567742	1	Shelter and indoor air in the twenty-first century--radon, smoking, and lung cancer risks.
+15	Hybrid	7	PMC1570096	1	Lung cancer attributable to indoor radon exposure in france: impact of the risk models and uncertainty analysis.
+15	Hybrid	8	PMC3226486	1	A case-referent study of lung cancer and incense smoke, smoking, and residential radon in Chinese men.
+15	Hybrid	9	PMC1566320	1	Exposure to atmospheric radon.
+15	Hybrid	10	PMC1519261	1	Effects of residential mobility on individual versus population risk of radon-related lung cancer.
+15	Final	1	PMC1519048	1	Design issues in studies of radon and lung cancer: implications of the joint effect of smoking and radon.
+15	Final	2	PMC1518835	1	Cancer risks from exposure to radon in homes.
+15	Final	3	PMC1519188	1	Potential for bias in epidemiologic studies that rely on glass-based retrospective assessment of radon.
+15	Final	4	PMC1637678	1	Radon and lung cancer risk: taking stock at the millenium.
+15	Final	5	PMC1567742	1	Shelter and indoor air in the twenty-first century--radon, smoking, and lung cancer risks.
+15	Final	6	PMC1566198	0	Lung cancer and environmental tobacco smoke: occupational risk to nonsmokers.
+15	Final	7	PMC1519515	1	Methodology issues in risk assessment for radon.
+15	Final	8	PMC1566203	1	Estimating lung cancer risk with exposure to environmental tobacco smoke.
+15	Final	9	PMC1518838	0	Radon exposure and cancers other than lung cancer in Swedish iron miners.
+15	Final	10	PMC1570096	1	Lung cancer attributable to indoor radon exposure in france: impact of the risk models and uncertainty analysis.
+15	Depth10	1	PMC1519048	1	Design issues in studies of radon and lung cancer: implications of the joint effect of smoking and radon.
+15	Depth10	2	PMC1518835	1	Cancer risks from exposure to radon in homes.
+15	Depth10	3	PMC1637678	1	Radon and lung cancer risk: taking stock at the millenium.
+15	Depth10	4	PMC1567742	1	Shelter and indoor air in the twenty-first century--radon, smoking, and lung cancer risks.
+15	Depth10	5	PMC1519515	1	Methodology issues in risk assessment for radon.
+15	Depth10	6	PMC1570096	1	Lung cancer attributable to indoor radon exposure in france: impact of the risk models and uncertainty analysis.
+15	Depth10	7	PMC3226486	1	A case-referent study of lung cancer and incense smoke, smoking, and residential radon in Chinese men.
+15	Depth10	8	PMC1566320	1	Exposure to atmospheric radon.
+15	Depth10	9	PMC1519261	1	Effects of residential mobility on individual versus population risk of radon-related lung cancer.
+15	Depth10	10	PMC6072010	1	Global Estimate of Lung Cancer Mortality Attributable to Residential Radon.
+16	BM25	1	PMC4710591	2	Global Association of Cold Spells and Adverse Health Effects: A Systematic Review and Meta-Analysis.
+16	BM25	2	PMC8204943	2	Cold Spells and Cause-Specific Mortality in 47 Japanese Prefectures: A Systematic Evaluation.
+16	BM25	3	PMC10445528	1	Cold Spells and the Onset of Acute Myocardial Infarction: A Nationwide Case-Crossover Study in 323 Chinese Cities.
+16	BM25	4	PMC8843087	2	Association between Cold Spells and Mortality Risk and Burden: A Nationwide Study in China.
+16	BM25	5	PMC10431497	1	Extreme Temperature Exposure and Risks of Preterm Birth Subtypes Based on a Nationwide Survey in China.
+16	BM25	6	PMC1240305	2	The impact of heat waves and cold spells on mortality rates in the Dutch population.
+16	BM25	7	PMC4256046	2	Comparative assessment of the effects of climate change on heat- and cold-related mortality in the United Kingdom and Australia.
+16	BM25	8	PMC1470203	0	Exposure to regular gasoline and ethanol oxyfuel during refueling in Alaska.
+16	BM25	9	PMC8906252	2	Nationwide Analysis of the Heat- and Cold-Related Mortality Trends in Switzerland between 1969 and 2017: The Role of Population Aging.
+16	BM25	10	PMC5332199	1	Ambient Temperature and Early Delivery of Singleton Pregnancies.
+16	Dense	1	PMC4710591	2	Global Association of Cold Spells and Adverse Health Effects: A Systematic Review and Meta-Analysis.
+16	Dense	2	PMC8204943	2	Cold Spells and Cause-Specific Mortality in 47 Japanese Prefectures: A Systematic Evaluation.
+16	Dense	3	PMC10445528	1	Cold Spells and the Onset of Acute Myocardial Infarction: A Nationwide Case-Crossover Study in 323 Chinese Cities.
+16	Dense	4	PMC1240305	2	The impact of heat waves and cold spells on mortality rates in the Dutch population.
+16	Dense	5	PMC8843087	2	Association between Cold Spells and Mortality Risk and Burden: A Nationwide Study in China.
+16	Dense	6	PMC3569675	2	Short-term effects of the 2008 cold spell on mortality in three subtropical cities in Guangdong Province, China.
+16	Dense	7	PMC8992967	2	Ambient Temperature and External Causes of Death in Japan from 1979 to 2015: A Time-Stratified Case-Crossover Analysis.
+16	Dense	8	PMC5933302	2	Longer-Term Impact of High and Low Temperature on Mortality: An International Study to Clarify Length of Mortality Displacement.
+16	Dense	9	PMC3440076	1	Ambient temperature and biomarkers of heart failure: a repeated measures analysis.
+16	Dense	10	PMC4256046	2	Comparative assessment of the effects of climate change on heat- and cold-related mortality in the United Kingdom and Australia.
+16	Hybrid	1	PMC4710591	2	Global Association of Cold Spells and Adverse Health Effects: A Systematic Review and Meta-Analysis.
+16	Hybrid	2	PMC8204943	2	Cold Spells and Cause-Specific Mortality in 47 Japanese Prefectures: A Systematic Evaluation.
+16	Hybrid	3	PMC10445528	1	Cold Spells and the Onset of Acute Myocardial Infarction: A Nationwide Case-Crossover Study in 323 Chinese Cities.
+16	Hybrid	4	PMC8843087	2	Association between Cold Spells and Mortality Risk and Burden: A Nationwide Study in China.
+16	Hybrid	5	PMC1240305	2	The impact of heat waves and cold spells on mortality rates in the Dutch population.
+16	Hybrid	6	PMC4256046	2	Comparative assessment of the effects of climate change on heat- and cold-related mortality in the United Kingdom and Australia.
+16	Hybrid	7	PMC3569675	2	Short-term effects of the 2008 cold spell on mortality in three subtropical cities in Guangdong Province, China.
+16	Hybrid	8	PMC8906252	2	Nationwide Analysis of the Heat- and Cold-Related Mortality Trends in Switzerland between 1969 and 2017: The Role of Population Aging.
+16	Hybrid	9	PMC1567975	1	Preventability of neonatal cold injury and its contribution to neonatal mortality.
+16	Hybrid	10	PMC5933302	2	Longer-Term Impact of High and Low Temperature on Mortality: An International Study to Clarify Length of Mortality Displacement.
+16	Final	1	PMC8204943	2	Cold Spells and Cause-Specific Mortality in 47 Japanese Prefectures: A Systematic Evaluation.
+16	Final	2	PMC1240305	2	The impact of heat waves and cold spells on mortality rates in the Dutch population.
+16	Final	3	PMC4710591	2	Global Association of Cold Spells and Adverse Health Effects: A Systematic Review and Meta-Analysis.
+16	Final	4	PMC3569675	2	Short-term effects of the 2008 cold spell on mortality in three subtropical cities in Guangdong Province, China.
+16	Final	5	PMC8843087	2	Association between Cold Spells and Mortality Risk and Burden: A Nationwide Study in China.
+16	Final	6	PMC1567975	1	Preventability of neonatal cold injury and its contribution to neonatal mortality.
+16	Final	7	PMC4256046	2	Comparative assessment of the effects of climate change on heat- and cold-related mortality in the United Kingdom and Australia.
+16	Final	8	PMC10855215	2	Heat and Cold Wave-Related Mortality Risk among United States Veterans with Chronic Obstructive Pulmonary Disease: A Case-Crossover Study.
+16	Final	9	PMC5933302	2	Longer-Term Impact of High and Low Temperature on Mortality: An International Study to Clarify Length of Mortality Displacement.
+16	Final	10	PMC4492264	0	A Case-Only Study of Vulnerability to Heat Wave-Related Mortality in New York City (2000-2011).
+16	Depth10	1	PMC8204943	2	Cold Spells and Cause-Specific Mortality in 47 Japanese Prefectures: A Systematic Evaluation.
+16	Depth10	2	PMC1240305	2	The impact of heat waves and cold spells on mortality rates in the Dutch population.
+16	Depth10	3	PMC4710591	2	Global Association of Cold Spells and Adverse Health Effects: A Systematic Review and Meta-Analysis.
+16	Depth10	4	PMC3569675	2	Short-term effects of the 2008 cold spell on mortality in three subtropical cities in Guangdong Province, China.
+16	Depth10	5	PMC8843087	2	Association between Cold Spells and Mortality Risk and Burden: A Nationwide Study in China.
+16	Depth10	6	PMC1567975	1	Preventability of neonatal cold injury and its contribution to neonatal mortality.
+16	Depth10	7	PMC4256046	2	Comparative assessment of the effects of climate change on heat- and cold-related mortality in the United Kingdom and Australia.
+16	Depth10	8	PMC5933302	2	Longer-Term Impact of High and Low Temperature on Mortality: An International Study to Clarify Length of Mortality Displacement.
+16	Depth10	9	PMC10445528	1	Cold Spells and the Onset of Acute Myocardial Infarction: A Nationwide Case-Crossover Study in 323 Chinese Cities.
+16	Depth10	10	PMC8906252	2	Nationwide Analysis of the Heat- and Cold-Related Mortality Trends in Switzerland between 1969 and 2017: The Role of Population Aging.
+17	BM25	1	PMC9994529	2	Inequitable Exposures to U.S. Coal Power Plant-Related PM2.5: 22 Years and Counting.
+17	BM25	2	PMC1892144	1	A comparison of the monetized impact of IQ decrements from mercury emissions.
+17	BM25	3	PMC1519254	1	Use of outpatient clinics as a health indicator for communities around a coal-fired power plant.
+17	BM25	4	PMC3114817	1	Estimating the global public health implications of electricity and coal consumption.
+17	BM25	5	PMC1566923	0	The air quality in Danish urban areas.
+17	BM25	6	PMC3385425	0	Association between residential proximity to fuel-fired power plants and hospitalization rate for respiratory diseases.
+17	BM25	7	PMC2569101	1	Benefits of reducing prenatal exposure to coal-burning pollutants to children's neurodevelopment in China.
+17	BM25	8	PMC1240271	1	Air quality in postunification Erfurt, East Germany: associating changes in pollutant concentrations with changes in emissions.
+17	BM25	9	PMC1470185	0	Airborne arsenic and urinary excretion of arsenic metabolites during boiler cleaning operations in a Slovak coal-fired power plant.
+17	BM25	10	PMC1241114	1	The importance of population susceptibility for air pollution risk assessment: a case study of power plants near Washington, DC.
+17	Dense	1	PMC9994529	2	Inequitable Exposures to U.S. Coal Power Plant-Related PM2.5: 22 Years and Counting.
+17	Dense	2	PMC1240271	1	Air quality in postunification Erfurt, East Germany: associating changes in pollutant concentrations with changes in emissions.
+17	Dense	3	PMC1867973	1	Quantifying the efficiency and equity implications of power plant air pollution control strategies in the United States.
+17	Dense	4	PMC1892127	0	Household air pollution from coal and biomass fuels in China: measurements, health impacts, and interventions.
+17	Dense	5	PMC1523507	0	Do waste incinerators induce adverse respiratory effects? An air quality and epidemiological study of six communities.
+17	Dense	6	PMC1513340	0	Coal home heating and environmental tobacco smoke in relation to lower respiratory illness in Czech children, from birth to 3 years of age.
+17	Dense	7	PMC1240560	1	Assessing the health benefits of urban air pollution reductions associated with climate change mitigation (2000-2020): Santiago, São Paulo, México City, and New York City.
+17	Dense	8	PMC1241060	0	The health impacts of exposure to indoor air pollution from solid fuels in developing countries: knowledge, gaps, and data needs.
+17	Dense	9	PMC1469669	1	Teplice program--the impact of air pollution on human health.
+17	Dense	10	PMC2649229	0	Coal use, stove improvement, and adult pneumonia mortality in Xuanwei, China: a retrospective cohort study.
+17	Hybrid	1	PMC9994529	2	Inequitable Exposures to U.S. Coal Power Plant-Related PM2.5: 22 Years and Counting.
+17	Hybrid	2	PMC1240271	1	Air quality in postunification Erfurt, East Germany: associating changes in pollutant concentrations with changes in emissions.
+17	Hybrid	3	PMC1892127	0	Household air pollution from coal and biomass fuels in China: measurements, health impacts, and interventions.
+17	Hybrid	4	PMC1469669	1	Teplice program--the impact of air pollution on human health.
+17	Hybrid	5	PMC1241114	1	The importance of population susceptibility for air pollution risk assessment: a case study of power plants near Washington, DC.
+17	Hybrid	6	PMC2569101	1	Benefits of reducing prenatal exposure to coal-burning pollutants to children's neurodevelopment in China.
+17	Hybrid	7	PMC3385425	0	Association between residential proximity to fuel-fired power plants and hospitalization rate for respiratory diseases.
+17	Hybrid	8	PMC1867973	1	Quantifying the efficiency and equity implications of power plant air pollution control strategies in the United States.
+17	Hybrid	9	PMC1892144	1	A comparison of the monetized impact of IQ decrements from mercury emissions.
+17	Hybrid	10	PMC6792381	0	Constituents of Household Air Pollution and Risk of Lung Cancer among Never-Smoking Women in Xuanwei and Fuyuan, China.
+17	Final	1	PMC9994529	2	Inequitable Exposures to U.S. Coal Power Plant-Related PM2.5: 22 Years and Counting.
+17	Final	2	PMC2569101	1	Benefits of reducing prenatal exposure to coal-burning pollutants to children's neurodevelopment in China.
+17	Final	3	PMC3114817	1	Estimating the global public health implications of electricity and coal consumption.
+17	Final	4	PMC1566923	0	The air quality in Danish urban areas.
+17	Final	5	PMC1240271	1	Air quality in postunification Erfurt, East Germany: associating changes in pollutant concentrations with changes in emissions.
+17	Final	6	PMC1567971	1	Follow-up of schoolchildren in the vicinity of a coal-fired power plant in Israel.
+17	Final	7	PMC1892127	0	Household air pollution from coal and biomass fuels in China: measurements, health impacts, and interventions.
+17	Final	8	PMC1241074	0	International expert workshop on the analysis of the economic and public health impacts of air pollution: workshop summary.
+17	Final	9	PMC1892144	1	A comparison of the monetized impact of IQ decrements from mercury emissions.
+17	Final	10	PMC2367664	1	Effects of prenatal exposure to coal-burning pollutants on children's development in China.
+17	Depth10	1	PMC9994529	2	Inequitable Exposures to U.S. Coal Power Plant-Related PM2.5: 22 Years and Counting.
+17	Depth10	2	PMC2569101	1	Benefits of reducing prenatal exposure to coal-burning pollutants to children's neurodevelopment in China.
+17	Depth10	3	PMC1240271	1	Air quality in postunification Erfurt, East Germany: associating changes in pollutant concentrations with changes in emissions.
+17	Depth10	4	PMC1892127	0	Household air pollution from coal and biomass fuels in China: measurements, health impacts, and interventions.
+17	Depth10	5	PMC1892144	1	A comparison of the monetized impact of IQ decrements from mercury emissions.
+17	Depth10	6	PMC3385425	0	Association between residential proximity to fuel-fired power plants and hospitalization rate for respiratory diseases.
+17	Depth10	7	PMC1241114	1	The importance of population susceptibility for air pollution risk assessment: a case study of power plants near Washington, DC.
+17	Depth10	8	PMC1867973	1	Quantifying the efficiency and equity implications of power plant air pollution control strategies in the United States.
+17	Depth10	9	PMC1469669	1	Teplice program--the impact of air pollution on human health.
+17	Depth10	10	PMC6792381	0	Constituents of Household Air Pollution and Risk of Lung Cancer among Never-Smoking Women in Xuanwei and Fuyuan, China.
+18	BM25	1	PMC11338042	1	A Mixed Methods Approach to Understanding the Public Health Impact of a School-Based Citizen Science Program to Reduce Arsenic in Private Well Water.
+18	BM25	2	PMC5332188	1	Climate and Health Co-Benefits in Low-Income Countries: A Case Study of Carbon Financed Water Filters in Kenya and a Call for Independent Monitoring.
+18	BM25	3	PMC5915202	0	Rice Consumption and Squamous Cell Carcinoma of the Skin in a United States Population.
+18	BM25	4	PMC1241349	0	Hair and toenail arsenic concentrations of residents living in areas with high environmental arsenic concentrations.
+18	BM25	5	PMC4977054	0	Associations between Blood and Urine Arsenic Concentrations and Global Levels of Post-Translational Histone Modifications in Bangladeshi Men and Women.
+18	BM25	6	PMC1240557	0	Acute pulmonary toxicity of particulate matter filter extracts in rats: coherence with epidemiologic studies in Utah Valley residents.
+18	BM25	7	PMC1533320	0	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+18	BM25	8	PMC1566451	0	TCE treatment pasta-bilities.
+18	BM25	9	PMC1392228	1	Prevalence of arsenic exposure from drinking water and awareness of its health risks in a Bangladeshi population: results from a large population-based study.
+18	BM25	10	PMC2592274	0	Following the water: a controlled study of drinking water storage in northern coastal Ecuador.
+18	Dense	1	PMC1519547	0	Cancer risks from arsenic in drinking water.
+18	Dense	2	PMC1470381	0	Inorganic arsenic: a need and an opportunity to improve risk assessment.
+18	Dense	3	PMC1852669	1	Health effects of exposure to natural arsenic in groundwater and coal in China: an overview of occurrence.
+18	Dense	4	PMC1257624	1	Metal attraction: an ironclad solution to arsenic contamination?
+18	Dense	5	PMC1566491	0	Excretion of arsenic in urine as a function of exposure to arsenic in drinking water.
+18	Dense	6	PMC1533320	0	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+18	Dense	7	PMC7724967	0	Inequalities in Public Water Arsenic Concentrations in Counties and Community Water Systems across the United States, 2006-2011.
+18	Dense	8	PMC1852658	0	Urinary arsenic metabolites in children and adults exposed to arsenic in drinking water in Inner Mongolia, China.
+18	Dense	9	PMC1567803	0	The effect of variable environmental arsenic contamination on urinary concentrations of arsenic species.
+18	Dense	10	PMC1240722	0	Chronic arsenic poisoning from burning high-arsenic-containing coal in Guizhou, China.
+18	Hybrid	1	PMC1519547	0	Cancer risks from arsenic in drinking water.
+18	Hybrid	2	PMC1533320	0	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+18	Hybrid	3	PMC11338042	1	A Mixed Methods Approach to Understanding the Public Health Impact of a School-Based Citizen Science Program to Reduce Arsenic in Private Well Water.
+18	Hybrid	4	PMC7724967	0	Inequalities in Public Water Arsenic Concentrations in Counties and Community Water Systems across the United States, 2006-2011.
+18	Hybrid	5	PMC1257624	1	Metal attraction: an ironclad solution to arsenic contamination?
+18	Hybrid	6	PMC1470381	0	Inorganic arsenic: a need and an opportunity to improve risk assessment.
+18	Hybrid	7	PMC1242004	0	Antimony: an unlikely confounder in the relationship between well water arsenic and health outcomes in Bangladesh.
+18	Hybrid	8	PMC1392228	1	Prevalence of arsenic exposure from drinking water and awareness of its health risks in a Bangladeshi population: results from a large population-based study.
+18	Hybrid	9	PMC4937860	1	Child Intelligence and Reductions in Water Arsenic and Manganese: A Two-Year Follow-up Study in Bangladesh.
+18	Hybrid	10	PMC1240722	0	Chronic arsenic poisoning from burning high-arsenic-containing coal in Guizhou, China.
+18	Final	1	PMC5783670	1	The Case for Universal Screening of Private Well Water Quality in the U.S. and Testing Requirements to Achieve It: Evidence from Arsenic.
+18	Final	2	PMC10967367	2	Effect of an Arsenic Mitigation Program on Arsenic Exposure in American Indian Communities: A Cluster Randomized Controlled Trial of the Community-Led Strong Heart Water Study Program.
+18	Final	3	PMC11338042	1	A Mixed Methods Approach to Understanding the Public Health Impact of a School-Based Citizen Science Program to Reduce Arsenic in Private Well Water.
+18	Final	4	PMC1519547	0	Cancer risks from arsenic in drinking water.
+18	Final	5	PMC4937860	1	Child Intelligence and Reductions in Water Arsenic and Manganese: A Two-Year Follow-up Study in Bangladesh.
+18	Final	6	PMC1533320	0	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+18	Final	7	PMC3230387	0	Estimating water supply arsenic levels in the New England Bladder Cancer Study.
+18	Final	8	PMC1257624	1	Metal attraction: an ironclad solution to arsenic contamination?
+18	Final	9	PMC7724967	0	Inequalities in Public Water Arsenic Concentrations in Counties and Community Water Systems across the United States, 2006-2011.
+18	Final	10	PMC4421773	0	Estimated exposure to arsenic in breastfed and formula-fed infants in a United States cohort.
+18	Depth10	1	PMC11338042	1	A Mixed Methods Approach to Understanding the Public Health Impact of a School-Based Citizen Science Program to Reduce Arsenic in Private Well Water.
+18	Depth10	2	PMC1519547	0	Cancer risks from arsenic in drinking water.
+18	Depth10	3	PMC4937860	1	Child Intelligence and Reductions in Water Arsenic and Manganese: A Two-Year Follow-up Study in Bangladesh.
+18	Depth10	4	PMC1533320	0	Design of an epidemiologic study of drinking water arsenic exposure and skin and bladder cancer risk in a U.S. population.
+18	Depth10	5	PMC1257624	1	Metal attraction: an ironclad solution to arsenic contamination?
+18	Depth10	6	PMC7724967	0	Inequalities in Public Water Arsenic Concentrations in Counties and Community Water Systems across the United States, 2006-2011.
+18	Depth10	7	PMC1392228	1	Prevalence of arsenic exposure from drinking water and awareness of its health risks in a Bangladeshi population: results from a large population-based study.
+18	Depth10	8	PMC1470381	0	Inorganic arsenic: a need and an opportunity to improve risk assessment.
+18	Depth10	9	PMC1240722	0	Chronic arsenic poisoning from burning high-arsenic-containing coal in Guizhou, China.
+18	Depth10	10	PMC1242004	0	Antimony: an unlikely confounder in the relationship between well water arsenic and health outcomes in Bangladesh.
+19	BM25	1	PMC2265027	2	Hypertension and exposure to noise near airports: the HYENA study.
+19	BM25	2	PMC1240772	1	The association between noise exposure and blood pressure and ischemic heart disease: a meta-analysis.
+19	BM25	3	PMC3261981	2	Long-term urban particulate air pollution, traffic noise, and arterial blood pressure.
+19	BM25	4	PMC4216159	2	High blood pressure and long-term exposure to indoor noise and air pollution from road traffic.
+19	BM25	5	PMC3261938	2	Transportation noise and blood pressure in a population-based sample of adults.
+19	BM25	6	PMC4014763	2	Associations between traffic noise, particulate air pollution, hypertension, and isolated systolic hypertension in adults: the KORA study.
+19	BM25	7	PMC7263450	2	Road Traffic Noise Exposure and Filled Prescriptions for Antihypertensive Medication: A Danish Cohort Study.
+19	BM25	8	PMC3569689	0	Long-term exposure to road traffic noise and incident diabetes: a cohort study.
+19	BM25	9	PMC4749080	0	Exposure to Road Traffic Noise and Behavioral Problems in 7-Year-Old Children: A Cohort Study.
+19	BM25	10	PMC6792364	2	Associations of Combined Exposures to Surrounding Green, Air Pollution, and Road Traffic Noise with Cardiometabolic Diseases.
+19	Dense	1	PMC4014763	2	Associations between traffic noise, particulate air pollution, hypertension, and isolated systolic hypertension in adults: the KORA study.
+19	Dense	2	PMC7263450	2	Road Traffic Noise Exposure and Filled Prescriptions for Antihypertensive Medication: A Danish Cohort Study.
+19	Dense	3	PMC4216159	2	High blood pressure and long-term exposure to indoor noise and air pollution from road traffic.
+19	Dense	4	PMC3261938	2	Transportation noise and blood pressure in a population-based sample of adults.
+19	Dense	5	PMC3984222	1	Association of long-term exposure to traffic-related air pollution with blood pressure and hypertension in an adult population-based cohort in Spain (the REGICOR study).
+19	Dense	6	PMC7422718	1	Exposure to Road Traffic Noise and Incidence of Acute Myocardial Infarction and Congestive Heart Failure: A Population-Based Cohort Study in Toronto, Canada.
+19	Dense	7	PMC2265027	2	Hypertension and exposure to noise near airports: the HYENA study.
+19	Dense	8	PMC1240772	1	The association between noise exposure and blood pressure and ischemic heart disease: a meta-analysis.
+19	Dense	9	PMC3261981	2	Long-term urban particulate air pollution, traffic noise, and arterial blood pressure.
+19	Dense	10	PMC5915207	1	Long-Term Exposure to Road Traffic Noise and Nitrogen Dioxide and Risk of Heart Failure: A Cohort Study.
+19	Hybrid	1	PMC4014763	2	Associations between traffic noise, particulate air pollution, hypertension, and isolated systolic hypertension in adults: the KORA study.
+19	Hybrid	2	PMC4216159	2	High blood pressure and long-term exposure to indoor noise and air pollution from road traffic.
+19	Hybrid	3	PMC2265027	2	Hypertension and exposure to noise near airports: the HYENA study.
+19	Hybrid	4	PMC7263450	2	Road Traffic Noise Exposure and Filled Prescriptions for Antihypertensive Medication: A Danish Cohort Study.
+19	Hybrid	5	PMC3261938	2	Transportation noise and blood pressure in a population-based sample of adults.
+19	Hybrid	6	PMC1240772	1	The association between noise exposure and blood pressure and ischemic heart disease: a meta-analysis.
+19	Hybrid	7	PMC3261981	2	Long-term urban particulate air pollution, traffic noise, and arterial blood pressure.
+19	Hybrid	8	PMC7422718	1	Exposure to Road Traffic Noise and Incidence of Acute Myocardial Infarction and Congestive Heart Failure: A Population-Based Cohort Study in Toronto, Canada.
+19	Hybrid	9	PMC3984222	1	Association of long-term exposure to traffic-related air pollution with blood pressure and hypertension in an adult population-based cohort in Spain (the REGICOR study).
+19	Hybrid	10	PMC5915207	1	Long-Term Exposure to Road Traffic Noise and Nitrogen Dioxide and Risk of Heart Failure: A Cohort Study.
+19	Final	1	PMC3984222	1	Association of long-term exposure to traffic-related air pollution with blood pressure and hypertension in an adult population-based cohort in Spain (the REGICOR study).
+19	Final	2	PMC3261981	2	Long-term urban particulate air pollution, traffic noise, and arterial blood pressure.
+19	Final	3	PMC4216159	2	High blood pressure and long-term exposure to indoor noise and air pollution from road traffic.
+19	Final	4	PMC3261938	2	Transportation noise and blood pressure in a population-based sample of adults.
+19	Final	5	PMC2265027	2	Hypertension and exposure to noise near airports: the HYENA study.
+19	Final	6	PMC7263450	2	Road Traffic Noise Exposure and Filled Prescriptions for Antihypertensive Medication: A Danish Cohort Study.
+19	Final	7	PMC4014763	2	Associations between traffic noise, particulate air pollution, hypertension, and isolated systolic hypertension in adults: the KORA study.
+19	Final	8	PMC1240772	1	The association between noise exposure and blood pressure and ischemic heart disease: a meta-analysis.
+19	Final	9	PMC7422718	1	Exposure to Road Traffic Noise and Incidence of Acute Myocardial Infarction and Congestive Heart Failure: A Population-Based Cohort Study in Toronto, Canada.
+19	Final	10	PMC4080522	2	Associations of short-term particle and noise exposures with markers of cardiovascular and respiratory health among highway maintenance workers.
+19	Depth10	1	PMC3984222	1	Association of long-term exposure to traffic-related air pollution with blood pressure and hypertension in an adult population-based cohort in Spain (the REGICOR study).
+19	Depth10	2	PMC3261981	2	Long-term urban particulate air pollution, traffic noise, and arterial blood pressure.
+19	Depth10	3	PMC4216159	2	High blood pressure and long-term exposure to indoor noise and air pollution from road traffic.
+19	Depth10	4	PMC3261938	2	Transportation noise and blood pressure in a population-based sample of adults.
+19	Depth10	5	PMC2265027	2	Hypertension and exposure to noise near airports: the HYENA study.
+19	Depth10	6	PMC7263450	2	Road Traffic Noise Exposure and Filled Prescriptions for Antihypertensive Medication: A Danish Cohort Study.
+19	Depth10	7	PMC4014763	2	Associations between traffic noise, particulate air pollution, hypertension, and isolated systolic hypertension in adults: the KORA study.
+19	Depth10	8	PMC1240772	1	The association between noise exposure and blood pressure and ischemic heart disease: a meta-analysis.
+19	Depth10	9	PMC7422718	1	Exposure to Road Traffic Noise and Incidence of Acute Myocardial Infarction and Congestive Heart Failure: A Population-Based Cohort Study in Toronto, Canada.
+19	Depth10	10	PMC5915207	1	Long-Term Exposure to Road Traffic Noise and Nitrogen Dioxide and Risk of Heart Failure: A Cohort Study.
+20	BM25	1	PMC1566509	2	Double exposure. Environmental tobacco smoke.
+20	BM25	2	PMC3621204	1	Early-life exposure to outdoor air pollution and respiratory health, ear infections, and eczema in infants from the INMA study.
+20	BM25	3	PMC1470010	1	Maternal smoking during pregnancy and postnatal exposure to environmental tobacco smoke as predisposition factors to acute respiratory infections.
+20	BM25	4	PMC3295343	0	Did smokefree legislation in England reduce exposure to secondhand smoke among nonsmoking adults? Cotinine analysis from the Health Survey for England.
+20	BM25	5	PMC3018504	0	Tobacco smoke exposure and altered nasal responses to live attenuated influenza virus.
+20	BM25	6	PMC4977048	0	Interactions between Diet and Exposure to Secondhand Smoke on the Prevalence of Childhood Obesity: Results from NHANES, 2007-2010.
+20	BM25	7	PMC1518893	0	Childhood cancer: overview of incidence trends and environmental carcinogens.
+20	BM25	8	PMC4384197	0	A longitudinal cohort study of body mass index and childhood exposure to secondhand tobacco smoke and air pollution: the Southern California Children's Health Study.
+20	BM25	9	PMC3701994	0	Secondhand tobacco smoke exposure in open and semi-open settings: a systematic review.
+20	BM25	10	PMC1241460	1	Presence of asthma risk factors and environmental exposures related to upper respiratory infection-triggered wheezing in middle school-age children.
+20	Dense	1	PMC1566509	2	Double exposure. Environmental tobacco smoke.
+20	Dense	2	PMC1637671	1	Environmental tobacco smoke, indoor allergens, and childhood asthma.
+20	Dense	3	PMC1470010	1	Maternal smoking during pregnancy and postnatal exposure to environmental tobacco smoke as predisposition factors to acute respiratory infections.
+20	Dense	4	PMC1570088	1	Traffic-related air pollution and otitis media.
+20	Dense	5	PMC3621204	1	Early-life exposure to outdoor air pollution and respiratory health, ear infections, and eczema in infants from the INMA study.
+20	Dense	6	PMC2022647	1	Developing asthma in childhood from exposure to secondhand tobacco smoke: insights from a meta-regression.
+20	Dense	7	PMC1240339	1	Environmental tobacco smoke, parental atopy, and childhood asthma.
+20	Dense	8	PMC1241460	1	Presence of asthma risk factors and environmental exposures related to upper respiratory infection-triggered wheezing in middle school-age children.
+20	Dense	9	PMC1518930	1	Indoor air pollution and childhood asthma: effective environmental interventions.
+20	Dense	10	PMC1253766	0	Racial differences in exposure to environmental tobacco smoke among children.
+20	Hybrid	1	PMC1566509	2	Double exposure. Environmental tobacco smoke.
+20	Hybrid	2	PMC1470010	1	Maternal smoking during pregnancy and postnatal exposure to environmental tobacco smoke as predisposition factors to acute respiratory infections.
+20	Hybrid	3	PMC3621204	1	Early-life exposure to outdoor air pollution and respiratory health, ear infections, and eczema in infants from the INMA study.
+20	Hybrid	4	PMC1241460	1	Presence of asthma risk factors and environmental exposures related to upper respiratory infection-triggered wheezing in middle school-age children.
+20	Hybrid	5	PMC1637671	1	Environmental tobacco smoke, indoor allergens, and childhood asthma.
+20	Hybrid	6	PMC2022647	1	Developing asthma in childhood from exposure to secondhand tobacco smoke: insights from a meta-regression.
+20	Hybrid	7	PMC4384197	0	A longitudinal cohort study of body mass index and childhood exposure to secondhand tobacco smoke and air pollution: the Southern California Children's Health Study.
+20	Hybrid	8	PMC1570088	1	Traffic-related air pollution and otitis media.
+20	Hybrid	9	PMC3701994	0	Secondhand tobacco smoke exposure in open and semi-open settings: a systematic review.
+20	Hybrid	10	PMC1566229	0	Introduction and summary: workshop on children's health and indoor mold exposure.
+20	Final	1	PMC1470010	1	Maternal smoking during pregnancy and postnatal exposure to environmental tobacco smoke as predisposition factors to acute respiratory infections.
+20	Final	2	PMC1566509	2	Double exposure. Environmental tobacco smoke.
+20	Final	3	PMC2022647	1	Developing asthma in childhood from exposure to secondhand tobacco smoke: insights from a meta-regression.
+20	Final	4	PMC4977048	0	Interactions between Diet and Exposure to Secondhand Smoke on the Prevalence of Childhood Obesity: Results from NHANES, 2007-2010.
+20	Final	5	PMC4384197	0	A longitudinal cohort study of body mass index and childhood exposure to secondhand tobacco smoke and air pollution: the Southern California Children's Health Study.
+20	Final	6	PMC1241460	1	Presence of asthma risk factors and environmental exposures related to upper respiratory infection-triggered wheezing in middle school-age children.
+20	Final	7	PMC3018504	0	Tobacco smoke exposure and altered nasal responses to live attenuated influenza virus.
+20	Final	8	PMC1566803	0	Association of prenatal maternal or postnatal child environmental tobacco smoke exposure and neurodevelopmental and behavioral problems in children.
+20	Final	9	PMC3621204	1	Early-life exposure to outdoor air pollution and respiratory health, ear infections, and eczema in infants from the INMA study.
+20	Final	10	PMC1570088	1	Traffic-related air pollution and otitis media.
+20	Depth10	1	PMC1470010	1	Maternal smoking during pregnancy and postnatal exposure to environmental tobacco smoke as predisposition factors to acute respiratory infections.
+20	Depth10	2	PMC1566509	2	Double exposure. Environmental tobacco smoke.
+20	Depth10	3	PMC2022647	1	Developing asthma in childhood from exposure to secondhand tobacco smoke: insights from a meta-regression.
+20	Depth10	4	PMC4384197	0	A longitudinal cohort study of body mass index and childhood exposure to secondhand tobacco smoke and air pollution: the Southern California Children's Health Study.
+20	Depth10	5	PMC1241460	1	Presence of asthma risk factors and environmental exposures related to upper respiratory infection-triggered wheezing in middle school-age children.
+20	Depth10	6	PMC3621204	1	Early-life exposure to outdoor air pollution and respiratory health, ear infections, and eczema in infants from the INMA study.
+20	Depth10	7	PMC1570088	1	Traffic-related air pollution and otitis media.
+20	Depth10	8	PMC1637671	1	Environmental tobacco smoke, indoor allergens, and childhood asthma.
+20	Depth10	9	PMC3701994	0	Secondhand tobacco smoke exposure in open and semi-open settings: a systematic review.
+20	Depth10	10	PMC1566229	0	Introduction and summary: workshop on children's health and indoor mold exposure.
