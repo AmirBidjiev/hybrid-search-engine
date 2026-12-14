@@ -4,7 +4,7 @@ Search across 8,618 environmental health papers on CPU. An inverted index powers
 
 On 20 English queries with 363 provisional AI judgments, nDCG@10 rose from **0.764** for BM25 to **0.837** after fusion and **0.855** after reranking. Median latency on the full corpus went from **6.3 ms** for fusion to **594 ms** with reranking. Independent human validation is still pending.
 
-[Ranking results](results/metrics.tsv) · [CPU benchmarks](results/scaling.tsv) · [Error analysis](ERRORS.md) · [Search implementation](search.py)
+[Slides in Russian](https://docs.google.com/presentation/d/1MElDuYA7C8qOR4tAJcmW1-yIyhWR038kWJwLJvIKXHQ/edit?usp=sharing) · [Ranking results](results/metrics.tsv) · [CPU benchmarks](results/scaling.tsv) · [Error analysis](ERRORS.md) · [Search implementation](search.py)
 
 ## Задача
 
