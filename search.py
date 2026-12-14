@@ -1,4 +1,6 @@
 """Exact retrieval, rank fusion, neural reranking and IVF."""
+from time import perf_counter
+
 import numpy as np
 from threadpoolctl import threadpool_limits
 
@@ -46,17 +48,25 @@ class Search:
         self.reranker = Encoder("rerank")
         self.vectors = vectors
 
-    def rank(self, query):
+    def rank(self, query, timings=None):
         n = len(self.docs)
-        vector = self.dense.batch([query])[0]
+        start = perf_counter()
         bm = top(self.lexical.scores(query), n)
+        lexical_end = perf_counter()
+        vector = self.dense.batch([query])[0]
         semantic = top(self.vectors @ vector, n)
+        dense_end = perf_counter()
         hybrid = fusion(n, bm, semantic)
+        fusion_end = perf_counter()
         pairs = [(query, passage(self.docs[i])) for i in hybrid[:30]]
         logits = self.reranker.encode(pairs)
 
         def rerank(k):
             return np.concatenate((hybrid[:k][top(logits[:k], k)], hybrid[k:]))
 
+        final = rerank(30)
+        if timings is not None:
+            timings.update(BM25=lexical_end - start, Dense=dense_end - lexical_end,
+                           Hybrid=fusion_end - start, Final=perf_counter() - start)
         return {"BM25": bm, "Dense": semantic, "Hybrid": hybrid,
-                "Final": rerank(30), "Depth10": rerank(10)}, vector
+                "Final": final, "Depth10": rerank(10)}, vector

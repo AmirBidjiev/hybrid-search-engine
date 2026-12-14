@@ -25,7 +25,7 @@ def desktop(engine):
     from tkinter.scrolledtext import ScrolledText
 
     win = tk.Tk()
-    win.title("EcoSearch   /   Environmental Health Perspectives")
+    win.title("Hybrid Search Engine   /   Environmental Health Perspectives")
     win.geometry("1160x760")
     win.minsize(850, 610)
     win.configure(bg="#f4f6f4")
@@ -45,7 +45,7 @@ def desktop(engine):
     win.rowconfigure(6, weight=2)
     header = tk.Frame(win, bg=dark, padx=26, pady=14)
     header.grid(row=0, column=0, sticky="ew")
-    tk.Label(header, text="EcoSearch", font=("Segoe UI", 21, "bold"),
+    tk.Label(header, text="Hybrid Search Engine", font=("Segoe UI", 18, "bold"),
              bg=dark, fg="white").pack(side="left")
     tk.Label(header, text=f"Environmental Health Perspectives     /     {len(engine.docs):,} публикаций".replace(",", " "),
              bg=dark, fg="#b8dcd4").pack(side="right")

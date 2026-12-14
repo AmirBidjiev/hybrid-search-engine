@@ -32,7 +32,7 @@ def main():
             raise ValueError("Progress belongs to a different pool")
     i = next((j for j, p in enumerate(pairs) if p not in grades), 0)
     win = tk.Tk()
-    win.title("EcoSearch   /   Проверка релевантности")
+    win.title("Hybrid Search Engine   /   Проверка релевантности")
     win.geometry("1000x730")
     win.configure(bg="#f4f6f4")
     caption = tk.StringVar()
